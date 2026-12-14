@@ -1,0 +1,41 @@
+﻿query_id,category,query,method,retrieved_count,judged_relevant_count,relevant_in_top5,precision_at_5,judged_pool_recall_at_5,reciprocal_rank,ndcg_at_5
+C01,Cross-lingual,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,Original BM25,5,4,4,0.8,1.0,1.0,1.0
+C01,Cross-lingual,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,Expanded BM25,5,4,4,0.8,1.0,1.0,1.0
+C02,Cross-lingual,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,Original BM25,5,5,5,1.0,1.0,1.0,1.0
+C02,Cross-lingual,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,Expanded BM25,5,5,5,1.0,1.0,1.0,1.0
+C03,Cross-lingual,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,Original BM25,5,5,5,1.0,1.0,1.0,0.774487192150212
+C03,Cross-lingual,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,Expanded BM25,5,5,5,1.0,1.0,1.0,0.774487192150212
+C04,Cross-lingual,What is the importance of studying history?,Original BM25,5,3,3,0.6,1.0,1.0,0.9726097514324383
+C04,Cross-lingual,What is the importance of studying history?,Expanded BM25,5,3,3,0.6,1.0,1.0,0.9726097514324383
+C05,Cross-lingual,What is energy and how is it measured?,Original BM25,5,3,3,0.6,1.0,0.5,0.708995963673403
+C05,Cross-lingual,What is energy and how is it measured?,Expanded BM25,5,3,3,0.6,1.0,0.5,0.708995963673403
+E01,English,What is biology and what does it study?,Original BM25,5,3,3,0.6,1.0,1.0,0.9060254355346824
+E01,English,What is biology and what does it study?,Expanded BM25,5,3,3,0.6,1.0,1.0,0.9060254355346824
+E02,English,How does the internet connect computers?,Original BM25,5,3,3,0.6,1.0,1.0,0.9128781396400242
+E02,English,How does the internet connect computers?,Expanded BM25,5,3,3,0.6,1.0,1.0,0.9128781396400242
+E03,English,What is agriculture and how did it support civilization?,Original BM25,5,1,1,0.2,1.0,0.2,0.38685280723454163
+E03,English,What is agriculture and how did it support civilization?,Expanded BM25,5,1,1,0.2,1.0,0.2,0.38685280723454163
+E04,English,What is the scientific method?,Original BM25,5,4,4,0.8,1.0,1.0,0.8282809531097817
+E04,English,What is the scientific method?,Expanded BM25,5,4,4,0.8,1.0,1.0,0.8282809531097817
+E05,English,What are renewable energy sources?,Original BM25,5,4,4,0.8,1.0,1.0,0.9475083622890744
+E05,English,What are renewable energy sources?,Expanded BM25,5,4,4,0.8,1.0,1.0,0.9475083622890744
+R01,Roman Urdu,computer kaise kaam karta hai,Original BM25,5,9,4,0.8,0.4444444444444444,1.0,0.4724368800748338
+R01,Roman Urdu,computer kaise kaam karta hai,Expanded BM25,5,9,5,1.0,0.5555555555555556,1.0,0.9026211001048622
+R02,Roman Urdu,internet kya hai aur kaise kaam karta hai,Original BM25,5,4,3,0.6,0.75,1.0,0.7022073976075581
+R02,Roman Urdu,internet kya hai aur kaise kaam karta hai,Expanded BM25,5,4,1,0.2,0.25,0.2,0.1700834227832046
+R03,Roman Urdu,zaraat kya hai aur iski ahmiyat kya hai,Original BM25,0,5,0,0.0,0.0,0.0,0.0
+R03,Roman Urdu,zaraat kya hai aur iski ahmiyat kya hai,Expanded BM25,5,5,5,1.0,1.0,1.0,0.7698986984637216
+R04,Roman Urdu,hayatiyat mein kya parhaya jata hai,Original BM25,0,5,0,0.0,0.0,0.0,0.0
+R04,Roman Urdu,hayatiyat mein kya parhaya jata hai,Expanded BM25,5,5,5,1.0,1.0,1.0,1.0
+R05,Roman Urdu,tajdeed pazeer tawanai kya hoti hai,Original BM25,0,5,0,0.0,0.0,0.0,0.0
+R05,Roman Urdu,tajdeed pazeer tawanai kya hoti hai,Expanded BM25,5,5,5,1.0,1.0,1.0,1.0
+U01,Urdu,سائنس میں سائنسی طریقہ کار کیا ہے؟,Original BM25,5,3,3,0.6,1.0,1.0,0.6440580160927207
+U01,Urdu,سائنس میں سائنسی طریقہ کار کیا ہے؟,Expanded BM25,5,3,3,0.6,1.0,1.0,0.6440580160927207
+U02,Urdu,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,Original BM25,5,4,4,0.8,1.0,1.0,0.9558295932317544
+U02,Urdu,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,Expanded BM25,5,4,4,0.8,1.0,1.0,0.9558295932317544
+U03,Urdu,تعلیم سے کیا مراد ہے؟,Original BM25,5,3,3,0.6,1.0,1.0,0.9515234565959557
+U03,Urdu,تعلیم سے کیا مراد ہے؟,Expanded BM25,5,3,3,0.6,1.0,1.0,0.9515234565959557
+U04,Urdu,تاریخ کا مطالعہ کیوں اہم ہے؟,Original BM25,5,2,2,0.4,1.0,1.0,0.631251450669265
+U04,Urdu,تاریخ کا مطالعہ کیوں اہم ہے؟,Expanded BM25,5,2,2,0.4,1.0,1.0,0.631251450669265
+U05,Urdu,مصنوعی ذہانت کیا ہے؟,Original BM25,5,3,3,0.6,1.0,1.0,0.7075790686744426
+U05,Urdu,مصنوعی ذہانت کیا ہے؟,Expanded BM25,5,3,3,0.6,1.0,1.0,0.7075790686744426

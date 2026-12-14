@@ -1,0 +1,38 @@
+[
+    {
+        "chunk_id": "sample_bilingual.txt_chunk_1",
+        "document_id": 1,
+        "document_name": "sample_bilingual.txt",
+        "language": "mixed",
+        "chunk_index": 0,
+        "original_text": "This is an English paragraph for testing semantic search. یہ اردو میں ایک نمونہ پیراگراف ہے۔ Artificial Intelligence is changing the world. مصنوعی ذہانت دنیا کو تبدیل کر رہی ہے۔",
+        "normalized_text": "this is an english paragraph for testing semantic search. یہ اردو میں ایک نمونہ پیراگراف ہے۔ artificial intelligence is changing the world. مصنوعی ذہانت دنیا کو تبدیل کر رہی ہے۔"
+    },
+    {
+        "chunk_id": "sample_bilingual.docx_chunk_1",
+        "document_id": 2,
+        "document_name": "sample_bilingual.docx",
+        "language": "mixed",
+        "chunk_index": 0,
+        "original_text": "Bilingual Test Document This is an English paragraph. یہ اردو کا ایک نمونہ پیراگراف ہے۔",
+        "normalized_text": "bilingual test document this is an english paragraph. یہ اردو کا ایک نمونہ پیراگراف ہے۔"
+    },
+    {
+        "chunk_id": "english_ai.txt_chunk_1",
+        "document_id": 3,
+        "document_name": "english_ai.txt",
+        "language": "english",
+        "chunk_index": 0,
+        "original_text": "Artificial intelligence enables computers to perform tasks that normally require human intelligence. Machine learning is an important branch of artificial intelligence. AI systems are used in healthcare, education, transportation, and scientific research.",
+        "normalized_text": "artificial intelligence enables computers to perform tasks that normally require human intelligence. machine learning is an important branch of artificial intelligence. ai systems are used in healthcare, education, transportation, and scientific research."
+    },
+    {
+        "chunk_id": "urdu_ai.txt_chunk_1",
+        "document_id": 4,
+        "document_name": "urdu_ai.txt",
+        "language": "urdu",
+        "chunk_index": 0,
+        "original_text": "مصنوعی ذہانت کمپیوٹرز کو ایسے کام انجام دینے کے قابل بناتی ہے جن کے لیے عام طور پر انسانی ذہانت درکار ہوتی ہے۔ مشین لرننگ مصنوعی ذہانت کی ایک اہم شاخ ہے۔ مصنوعی ذہانت صحت، تعلیم، ٹرانسپورٹ اور سائنسی تحقیق میں استعمال ہوتی ہے۔",
+        "normalized_text": "مصنوعی ذہانت کمپیوٹرز کو ایسے کام انجام دینے کے قابل بناتی ہے جن کے لیے عام طور پر انسانی ذہانت درکار ہوتی ہے۔ مشین لرننگ مصنوعی ذہانت کی ایک اہم شاخ ہے۔ مصنوعی ذہانت صحت، تعلیم، ٹرانسپورٹ اور سائنسی تحقیق میں استعمال ہوتی ہے۔"
+    }
+]

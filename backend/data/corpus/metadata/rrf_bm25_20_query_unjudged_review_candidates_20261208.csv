@@ -1,0 +1,13 @@
+﻿query_id,chunk_id,document_name,document_language,rrf_rank,proposed_grade,proposed_note,review_status
+R01,ur_wiki_computer_chunk_9,کمپیوٹر,ur,3,1,Partial information about stored-program instructions.,PENDING_USER_CONFIRMATION
+R01,en_wiki_computer_chunk_21,Computer,en,5,0,Historical information; does not explain computer working.,PENDING_USER_CONFIRMATION
+R02,en_wiki_internet_chunk_25,Internet,en,4,0,Advertising and politics; not an explanation of internet working.,PENDING_USER_CONFIRMATION
+R02,en_wiki_internet_chunk_49,Internet,en,5,0,References and further reading; no useful answer.,PENDING_USER_CONFIRMATION
+R03,en_wiki_education_chunk_25,Education,en,1,0,"Education content, unrelated to agriculture.",PENDING_USER_CONFIRMATION
+R03,en_wiki_education_chunk_26,Education,en,3,0,"Education curriculum, unrelated to agriculture.",PENDING_USER_CONFIRMATION
+R03,en_wiki_education_chunk_42,Education,en,5,0,"Sociology of education, unrelated to agriculture.",PENDING_USER_CONFIRMATION
+R04,en_wiki_history_chunk_3,History,en,1,0,"History content, unrelated to biology.",PENDING_USER_CONFIRMATION
+R04,en_wiki_education_chunk_42,Education,en,3,0,"Education psychology, unrelated to biology.",PENDING_USER_CONFIRMATION
+R04,en_wiki_education_chunk_41,Education,en,5,0,"Teaching methods, unrelated to biology.",PENDING_USER_CONFIRMATION
+R05,en_wiki_renewable_energy_chunk_58,Renewable energy,en,2,0,"References and external links, not an answer.",PENDING_USER_CONFIRMATION
+R05,en_wiki_renewable_energy_chunk_1,Renewable energy,en,4,2,Direct definition and examples of renewable energy.,PENDING_USER_CONFIRMATION

@@ -1,0 +1,9 @@
+﻿category,method,query_count,mean_judged_coverage_at_5,mean_precision_at_5_lower_bound,mean_judged_pool_recall_at_5,mean_mrr_at_5,mean_ndcg_at_5_lower_bound,mean_language_compliance_at_5
+Roman Urdu,Current RRF-BM25,5,0.92,0.56,0.49,0.6666666666666666,0.4736093442903982,0.48
+Roman Urdu,Urdu-only BM25,5,0.88,0.8,0.6766666666666666,1.0,0.7525846311207649,1.0
+Urdu,Current RRF-BM25,5,1.0,0.6,1.0,1.0,0.7780483170528277,1.0
+Urdu,Urdu-only BM25,5,1.0,0.6,1.0,1.0,0.7780483170528277,1.0
+English,Current RRF-BM25,5,0.96,0.6,1.0,0.84,0.8040220434310471,1.0
+English,Urdu-only BM25,5,0.8,0.48000000000000004,0.8,0.64,0.613733511633616,0.96
+Cross-lingual,Current RRF-BM25,5,1.0,0.8,1.0,0.9,0.8912185814512107,0.0
+Cross-lingual,Urdu-only BM25,5,1.0,0.8,1.0,0.9,0.8912185814512107,0.0

@@ -1,0 +1,1 @@
+﻿Artificial intelligence is a branch of computer science that develops systems capable of performing tasks that normally require human intelligence. These systems can learn from data, recognize patterns, understand language, and solve problems. Artificial intelligence is used in healthcare, education, transportation, and scientific research.

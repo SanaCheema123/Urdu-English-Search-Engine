@@ -1,0 +1,26 @@
+﻿query,method,rank,document,language,chunk_id,score
+masnooi zehanat kya hai,Expanded BM25,1,مصنوعی ذہانت,ur,ur_wiki_artificial_intelligence_chunk_2,18.336365
+masnooi zehanat kya hai,Expanded BM25,2,مصنوعی ذہانت,ur,ur_wiki_artificial_intelligence_chunk_3,17.779167
+masnooi zehanat kya hai,Expanded BM25,3,مصنوعی ذہانت,ur,ur_wiki_artificial_intelligence_chunk_1,17.597985
+masnooi zehanat kya hai,Expanded BM25,4,مصنوعی ذہانت,ur,ur_wiki_artificial_intelligence_chunk_4,15.916537
+masnooi zehanat kya hai,Expanded BM25,5,Artificial intelligence,en,en_wiki_artificial_intelligence_chunk_83,12.76128
+ilm hasil karna kyun zaroori hai,Expanded BM25,1,سائنس,ur,ur_wiki_science_chunk_33,19.674237
+ilm hasil karna kyun zaroori hai,Expanded BM25,2,تاریخ,ur,ur_wiki_history_chunk_2,13.434235
+ilm hasil karna kyun zaroori hai,Expanded BM25,3,سائنس,ur,ur_wiki_science_chunk_43,12.147603
+ilm hasil karna kyun zaroori hai,Expanded BM25,4,حیاتیات,ur,ur_wiki_biology_chunk_1,11.882903
+ilm hasil karna kyun zaroori hai,Expanded BM25,5,تاریخ,ur,ur_wiki_history_chunk_5,11.694903
+computer kaise kaam karta hai,Original BM25,1,Computer,en,en_wiki_computer_chunk_31,4.906261
+computer kaise kaam karta hai,Original BM25,2,Computer,en,en_wiki_computer_chunk_30,4.872309
+computer kaise kaam karta hai,Original BM25,3,Computer,en,en_wiki_computer_chunk_33,4.267048
+computer kaise kaam karta hai,Original BM25,4,Computer,en,en_wiki_computer_chunk_45,4.260596
+computer kaise kaam karta hai,Original BM25,5,Computer,en,en_wiki_computer_chunk_50,4.260596
+computer kaise kaam karta hai,Expanded BM25,1,کمپیوٹر,ur,ur_wiki_computer_chunk_5,21.776487
+computer kaise kaam karta hai,Expanded BM25,2,کمپیوٹر,ur,ur_wiki_computer_chunk_17,16.067551
+computer kaise kaam karta hai,Expanded BM25,3,کمپیوٹر,ur,ur_wiki_computer_chunk_15,14.569253
+computer kaise kaam karta hai,Expanded BM25,4,کمپیوٹر,ur,ur_wiki_computer_chunk_14,13.858358
+computer kaise kaam karta hai,Expanded BM25,5,کمپیوٹر,ur,ur_wiki_computer_chunk_1,13.120819
+kheti aur zaraat mein kya farq hai,Expanded BM25,1,زراعت,ur,ur_wiki_agriculture_chunk_1,22.866931
+kheti aur zaraat mein kya farq hai,Expanded BM25,2,زراعت,ur,ur_wiki_agriculture_chunk_8,16.858619
+kheti aur zaraat mein kya farq hai,Expanded BM25,3,زراعت,ur,ur_wiki_agriculture_chunk_4,16.548076
+kheti aur zaraat mein kya farq hai,Expanded BM25,4,زراعت,ur,ur_wiki_agriculture_chunk_17,15.393962
+kheti aur zaraat mein kya farq hai,Expanded BM25,5,Agriculture,en,en_wiki_agriculture_chunk_13,15.283168

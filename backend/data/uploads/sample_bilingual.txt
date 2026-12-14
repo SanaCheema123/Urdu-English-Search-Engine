@@ -1,0 +1,4 @@
+﻿This is an English paragraph for testing semantic search.
+یہ اردو میں ایک نمونہ پیراگراف ہے۔
+Artificial Intelligence is changing the world.
+مصنوعی ذہانت دنیا کو تبدیل کر رہی ہے۔

@@ -1,0 +1,27 @@
+{
+  "experiment": "Initial Retrieval Baselines",
+  "corpus": {
+    "documents": 4,
+    "chunks": 4
+  },
+  "evaluation": {
+    "queries": 4,
+    "cutoff": 4,
+    "status": "preliminary"
+  },
+  "BM25": {
+    "recall_at_4": 0.75,
+    "precision_at_4": 0.25,
+    "mrr": 1.0
+  },
+  "BGE-M3": {
+    "recall_at_4": 1.0,
+    "precision_at_4": 0.375,
+    "mrr": 1.0
+  },
+  "notes": [
+    "Both systems were evaluated using the same preliminary relevance judgments.",
+    "The corpus and evaluation query set are too small for general performance claims.",
+    "These results are experimental baselines, not final benchmark results."
+  ]
+}

@@ -1,0 +1,41 @@
+﻿query_id,category,method,judged_coverage_at_5,precision_at_5_lower_bound,judged_pool_recall_at_5,mrr_at_5,ndcg_at_5_lower_bound,language_compliance_at_5,judged_at_5,unjudged_at_5,relevant_at_5,total_judged_relevant
+R01,Roman Urdu,Current production RRF-BM25,1.0,0.8,0.4,1.0,0.5296347172140421,0.4,5,0,4,10
+R01,Roman Urdu,Urdu-only BM25,1.0,1.0,0.5,1.0,0.9026211001048622,1.0,5,0,5,10
+R02,Roman Urdu,Current production RRF-BM25,0.6,0.6,0.75,1.0,0.7519536097687967,0.6,3,2,3,4
+R02,Roman Urdu,Urdu-only BM25,0.6,0.2,0.25,1.0,0.4396592698888862,1.0,3,2,1,4
+R03,Roman Urdu,Current production RRF-BM25,1.0,0.4,0.4,0.5,0.2145327032398032,0.4,5,0,2,5
+R03,Roman Urdu,Urdu-only BM25,1.0,1.0,1.0,1.0,0.7698986984637216,1.0,5,0,5,5
+R04,Roman Urdu,Current production RRF-BM25,1.0,0.4,0.4,0.5,0.360054614577234,0.4,5,0,2,5
+R04,Roman Urdu,Urdu-only BM25,0.8,0.8,0.8,1.0,0.8539316501572934,1.0,4,1,4,5
+R05,Roman Urdu,Current production RRF-BM25,1.0,0.6,0.5,0.3333333333333333,0.511871076652115,0.6,5,0,3,6
+R05,Roman Urdu,Urdu-only BM25,1.0,1.0,0.8333333333333334,1.0,0.7968124369890611,1.0,5,0,5,6
+U01,Urdu,Current production RRF-BM25,1.0,0.6,1.0,1.0,0.6440580160927207,1.0,5,0,3,3
+U01,Urdu,Urdu-only BM25,1.0,0.6,1.0,1.0,0.6440580160927207,1.0,5,0,3,3
+U02,Urdu,Current production RRF-BM25,1.0,0.8,1.0,1.0,0.9558295932317544,1.0,5,0,4,4
+U02,Urdu,Urdu-only BM25,1.0,0.8,1.0,1.0,0.9558295932317544,1.0,5,0,4,4
+U03,Urdu,Current production RRF-BM25,1.0,0.6,1.0,1.0,0.9515234565959557,1.0,5,0,3,3
+U03,Urdu,Urdu-only BM25,1.0,0.6,1.0,1.0,0.9515234565959557,1.0,5,0,3,3
+U04,Urdu,Current production RRF-BM25,1.0,0.4,1.0,1.0,0.631251450669265,1.0,5,0,2,2
+U04,Urdu,Urdu-only BM25,1.0,0.4,1.0,1.0,0.631251450669265,1.0,5,0,2,2
+U05,Urdu,Current production RRF-BM25,1.0,0.6,1.0,1.0,0.7075790686744426,1.0,5,0,3,3
+U05,Urdu,Urdu-only BM25,1.0,0.6,1.0,1.0,0.7075790686744426,1.0,5,0,3,3
+E01,English,Current production RRF-BM25,1.0,0.6,1.0,1.0,0.9060254355346824,1.0,5,0,3,3
+E01,English,Urdu-only BM25,1.0,0.6,1.0,1.0,0.9060254355346824,1.0,5,0,3,3
+E02,English,Current production RRF-BM25,0.8,0.6,1.0,1.0,0.9514426589871553,1.0,4,1,3,3
+E02,English,Urdu-only BM25,0.0,0.0,0.0,0.0,0.0,0.8,0,5,0,3
+E03,English,Current production RRF-BM25,1.0,0.2,1.0,0.2,0.38685280723454163,1.0,5,0,1,1
+E03,English,Urdu-only BM25,1.0,0.2,1.0,0.2,0.38685280723454163,1.0,5,0,1,1
+E04,English,Current production RRF-BM25,1.0,0.8,1.0,1.0,0.8282809531097817,1.0,5,0,4,4
+E04,English,Urdu-only BM25,1.0,0.8,1.0,1.0,0.8282809531097817,1.0,5,0,4,4
+E05,English,Current production RRF-BM25,1.0,0.8,1.0,1.0,0.9475083622890744,1.0,5,0,4,4
+E05,English,Urdu-only BM25,1.0,0.8,1.0,1.0,0.9475083622890744,1.0,5,0,4,4
+C01,Cross-lingual,Current production RRF-BM25,1.0,0.8,1.0,1.0,1.0,0.0,5,0,4,4
+C01,Cross-lingual,Urdu-only BM25,1.0,0.8,1.0,1.0,1.0,0.0,5,0,4,4
+C02,Cross-lingual,Current production RRF-BM25,1.0,1.0,1.0,1.0,1.0,0.0,5,0,5,5
+C02,Cross-lingual,Urdu-only BM25,1.0,1.0,1.0,1.0,1.0,0.0,5,0,5,5
+C03,Cross-lingual,Current production RRF-BM25,1.0,1.0,1.0,1.0,0.774487192150212,0.0,5,0,5,5
+C03,Cross-lingual,Urdu-only BM25,1.0,1.0,1.0,1.0,0.774487192150212,0.0,5,0,5,5
+C04,Cross-lingual,Current production RRF-BM25,1.0,0.6,1.0,1.0,0.9726097514324383,0.0,5,0,3,3
+C04,Cross-lingual,Urdu-only BM25,1.0,0.6,1.0,1.0,0.9726097514324383,0.0,5,0,3,3
+C05,Cross-lingual,Current production RRF-BM25,1.0,0.6,1.0,0.5,0.708995963673403,0.0,5,0,3,3
+C05,Cross-lingual,Urdu-only BM25,1.0,0.6,1.0,0.5,0.708995963673403,0.0,5,0,3,3

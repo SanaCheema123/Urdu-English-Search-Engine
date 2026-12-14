@@ -1,0 +1,30 @@
+{
+  "experiment": "BM25 vs BGE-M3 vs Hybrid Retrieval",
+  "corpus_chunks": 4,
+  "evaluation_queries": 4,
+  "cutoff": 4,
+  "results": {
+    "BM25": {
+      "recall_at_4": 0.75,
+      "precision_at_4": 0.25,
+      "mrr": 1.0
+    },
+    "BGE-M3": {
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.375,
+      "mrr": 1.0
+    },
+    "Hybrid_RRF": {
+      "recall_at_4": 1.0,
+      "precision_at_4": 0.375,
+      "mrr": 1.0
+    }
+  },
+  "conclusion": "Hybrid matched BGE-M3 on all three aggregate metrics in this preliminary experiment.",
+  "limitations": [
+    "Only 4 chunks were indexed.",
+    "Only 4 evaluation queries were used.",
+    "Relevance judgments require further independent validation.",
+    "Results are preliminary and cannot establish general model superiority."
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "manifest_type": "retrospective_snapshot",
+  "historical_run_provenance_verified": false,
+  "snapshot_created_at_utc": "2026-12-07T04:53:00Z",
+  "experiment_name": "20-query BM25 Original vs Expanded Retrieval",
+  "experiment_artifact_date": "2026-12-06",
+  "inputs": [
+    {
+      "relative_path": "backend/data/corpus/chunks/all_chunks.jsonl",
+      "file_size_bytes": 1556956,
+      "sha256": "bd46cce1e711ca7e5ebb3a6df8df7f58da05609b8afda1fbd563a6f3dda6d673",
+      "role": "input",
+      "counts": {
+        "nonblank_jsonl_record_count": 805
+      }
+    },
+    {
+      "relative_path": "backend/data/corpus/metadata/bm25_20_query_benchmark_repaired_20261206.csv",
+      "file_size_bytes": 1781,
+      "sha256": "7afd1cb01bfedf902745de553325e3fd34d861d11b69b67aefb0bf6dfb6f42bd",
+      "role": "input",
+      "counts": {
+        "query_count": 20,
+        "category_distribution": {
+          "Cross-lingual": 5,
+          "English": 5,
+          "Roman Urdu": 5,
+          "Urdu": 5
+        }
+      }
+    },
+    {
+      "relative_path": "backend/data/corpus/metadata/bm25_20_query_relevance_review_20261206.csv",
+      "file_size_bytes": 203396,
+      "sha256": "66992bbc311f74841f7a8586c92dcf3baddf85d2aef3cbe66efca60ecfaf074b",
+      "role": "input",
+      "counts": {
+        "total_rows": 110,
+        "reviewed_rows": 110,
+        "review_status_distribution": {
+          "REVIEWED": 110
+        },
+        "grade_distribution": {
+          "0": 36,
+          "1": 32,
+          "2": 42
+        }
+      }
+    }
+  ],
+  "implementation": [
+    {
+      "relative_path": "eval_bm25_20_query_retrieval.py",
+      "file_size_bytes": 11489,
+      "sha256": "bba4b6fff36953c8fb590e024de2a8d91425d9ac27eed36e042d00cc62d253d4",
+      "role": "implementation"
+    },
+    {
+      "relative_path": "eval_bm25_20_query_metrics.py",
+      "file_size_bytes": 21474,
+      "sha256": "79da8f65815c55a9d8053936877635a3363cfecfb133e66fca36e8f81ec228c2",
+      "role": "implementation"
+    },
+    {
+      "relative_path": "backend/app/retrieval/bm25_search.py",
+      "file_size_bytes": 7387,
+      "sha256": "3273ba35f626bb7dcb92726e228e4e466a68c16d7817c7d3d37da1ce7621a878",
+      "role": "implementation"
+    },
+    {
+      "relative_path": "backend/app/document_processing/roman_urdu_normalizer.py",
+      "file_size_bytes": 4766,
+      "sha256": "d499794d835cfffb7feb062534712210b850867cdc3ebc7a38ca1cec07f636b8",
+      "role": "implementation"
+    },
+    {
+      "relative_path": "backend/requirements.txt",
+      "file_size_bytes": 199,
+      "sha256": "24dc776051db45e4d962d46cedde077346aa47ae36669e8ee4fa61c10b2932af",
+      "role": "implementation"
+    }
+  ],
+  "outputs": [
+    {
+      "relative_path": "backend/data/corpus/metadata/bm25_20_query_retrieval_results_20261206.csv",
+      "file_size_bytes": 325541,
+      "sha256": "f6ae0d5ce9a368ac2a05dd5551cd426badb0c59a541fb2f34dc40fdcb1982b6c",
+      "role": "output",
+      "counts": {
+        "row_count": 185,
+        "method_distribution": {
+          "Expanded BM25": 100,
+          "Original BM25": 85
+        }
+      }
+    },
+    {
+      "relative_path": "backend/data/corpus/metadata/bm25_20_query_retrieval_summary_20261206.csv",
+      "file_size_bytes": 4230,
+      "sha256": "7fb53712d8b97ec420c06cded00fa4d60c9e11fa9f2738bd69f9bf1253b84100",
+      "role": "output",
+      "counts": {
+        "row_count": 40
+      }
+    },
+    {
+      "relative_path": "backend/data/corpus/metadata/bm25_20_query_metrics_per_query_20261206.csv",
+      "file_size_bytes": 4621,
+      "sha256": "d8aef8e2f72a5daa029fca087e871428619ae6063e8289c2718b6f7a7f6c6f80",
+      "role": "output",
+      "counts": {
+        "row_count": 40
+      }
+    },
+    {
+      "relative_path": "backend/data/corpus/metadata/bm25_20_query_metrics_summary_20261206.csv",
+      "file_size_bytes": 279,
+      "sha256": "d8e9928734cfacf040ad8bdee960100ea0de7958ed1785b42d04d4d450b64915",
+      "role": "output",
+      "counts": {
+        "row_count": 2
+      }
+    },
+    {
+      "relative_path": "backend/data/corpus/metadata/bm25_20_query_metrics_by_category_20261206.csv",
+      "file_size_bytes": 653,
+      "sha256": "38fdb62e97fee4320e1803c80b53d53aa43680bee7ff93316ee2e1e608ea8ec7",
+      "role": "output",
+      "counts": {
+        "row_count": 8
+      }
+    }
+  ],
+  "audit_reports": [
+    {
+      "relative_path": "backend/data/corpus/metadata/bm25_20_query_independent_audit_20261207_094108.txt",
+      "file_size_bytes": 9826,
+      "sha256": "4cb7a5e887c3a16b9d06b4497e9e011e84e0b0d94d299fc5a97883eec6d5b332",
+      "role": "audit"
+    }
+  ],
+  "environment": {
+    "label": "CURRENT SNAPSHOT — not historical run environment",
+    "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\umair\\Documents\\Urdu-English-Search-Engine\\.venv\\Scripts\\python.exe",
+    "rank_bm25_version": "0.2.2",
+    "BM25Okapi_constructor_signature_current": "(corpus, tokenizer=None, k1=1.5, b=0.75, epsilon=0.25)",
+    "BM25Okapi_constructor_defaults_current": {
+      "tokenizer": null,
+      "k1": 1.5,
+      "b": 0.75,
+      "epsilon": 0.25
+    }
+  },
+  "retrieval_methodology": {
+    "tokenizer": {
+      "configuration": {
+        "regex": "[A-Za-z0-9_]+|[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF]+",
+        "lowercases_input": true
+      },
+      "comparison": {
+        "value": "Evaluator and BM25Search tokenizers match",
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "eval_bm25_20_query_retrieval.py: tokenize",
+          "backend/app/retrieval/bm25_search.py: BM25Search.tokenize"
+        ]
+      }
+    },
+    "scoring": {
+      "implementation": {
+        "value": "rank_bm25.BM25Okapi",
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "Both evaluator and BM25Search import BM25Okapi",
+          "Both construct BM25Okapi from corpus token lists"
+        ]
+      },
+      "constructor_calls_current_source": [
+        {
+          "positional_argument_count": 1,
+          "keyword_arguments": []
+        },
+        {
+          "positional_argument_count": 1,
+          "keyword_arguments": []
+        }
+      ],
+      "parameters_explicitly_supplied": [],
+      "constructor_parameters_are_defaulted_in_current_source": true,
+      "historical_effective_parameters": "unknown"
+    },
+    "original_method": {
+      "query_input": {
+        "value": "Raw query tokens; no query expansion in this scoring call",
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "eval_bm25_20_query_retrieval.py: original_scores"
+        ]
+      }
+    },
+    "expanded_method": {
+      "query_input": {
+        "value": "BM25Search.search(query, top_k=len(documents))",
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "eval_bm25_20_query_retrieval.py: expanded_matches"
+        ]
+      },
+      "roman_urdu_variants": {
+        "value": "Original, English-normalized, and Urdu-script V2 variants when Roman Urdu is detected; exact duplicate variants removed",
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "backend/app/retrieval/bm25_search.py: get_query_variants",
+          "backend/app/document_processing/roman_urdu_normalizer.py"
+        ]
+      },
+      "candidate_deduplication_and_aggregation": {
+        "value": "Deduplicate by chunk_id; retain maximum BM25 score across variants",
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "backend/app/retrieval/bm25_search.py: search"
+        ]
+      }
+    },
+    "filters_and_ranking": {
+      "positive_score_filter": {
+        "value": "score > 0",
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "Original and Expanded filtering in the retrieval evaluator"
+        ]
+      },
+      "final_top_k": {
+        "value": 5,
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "Original and Expanded final top-five selection"
+        ]
+      },
+      "expanded_candidate_retrieval_cap": {
+        "value": "len(documents) (corpus size)",
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "Expanded search call in the retrieval evaluator"
+        ]
+      },
+      "tie_breaking": {
+        "value": "Score descending, then chunk_id ascending",
+        "verification": "verified_from_current_source",
+        "evidence": [
+          "Original evaluator sort key: (-score, chunk_id)",
+          "BM25Search sort key: (-score, chunk_id)"
+        ]
+      }
+    },
+    "corpus_and_tokenizer_equivalence": {
+      "value": "Same documents and identical tokenized corpus are asserted",
+      "verification": "verified_from_current_source",
+      "evidence": [
+        "eval_bm25_20_query_retrieval.py: shared documents and tokenized_documents assertion"
+      ]
+    }
+  },
+  "known_limitations": [
+    "Current hashes do not prove historical file contents.",
+    "Current Python and package versions do not prove historical versions.",
+    "The original execution timestamp is not established by artifact filenames.",
+    "Reviewer identity, blinding, and adjudication history may be unavailable.",
+    "Judged-pool recall is not exhaustive corpus recall.",
+    "The requirements file does not pin rank-bm25; historical BM25 defaults cannot be established from the current environment."
+  ],
+  "validation": {
+    "required_files_present": true,
+    "expected_data_counts": {
+      "corpus_records": 805,
+      "query_count": 20,
+      "relevance_review_rows": 110,
+      "retrieval_result_rows": 185,
+      "retrieval_summary_rows": 40,
+      "per_query_metric_rows": 40,
+      "overall_metric_rows": 2,
+      "category_metric_rows": 8
+    },
+    "data_counts_match_expected": {
+      "corpus_records": true,
+      "query_count": true,
+      "relevance_review_rows": true,
+      "retrieval_result_rows": true,
+      "retrieval_summary_rows": true,
+      "per_query_metric_rows": true,
+      "overall_metric_rows": true,
+      "category_metric_rows": true
+    },
+    "all_110_relevance_rows_marked_reviewed": true,
+    "recorded_file_hashes_match_at_capture": true,
+    "recorded_file_hashes_rechecked_after_write": true,
+    "generated_json_read_back_and_validated": true,
+    "manifest_file_excluded_from_input_hashes": true
+  },
+  "manifest_path": "backend/data/corpus/metadata/bm25_20_query_retrospective_manifest_20261207_045300.json"
+}

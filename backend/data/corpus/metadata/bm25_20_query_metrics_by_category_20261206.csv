@@ -1,0 +1,9 @@
+﻿category,method,query_count,macro_precision_at_5,macro_judged_pool_recall_at_5,macro_mrr_at_5,macro_ndcg_at_5
+Roman Urdu,Original BM25,5,0.27999999999999997,0.23888888888888887,0.4,0.2349288555364784
+Roman Urdu,Expanded BM25,5,0.68,0.7611111111111111,0.74,0.6947065949846492
+Urdu,Original BM25,5,0.6,1.0,1.0,0.7780483170528277
+Urdu,Expanded BM25,5,0.6,1.0,1.0,0.7780483170528277
+English,Original BM25,5,0.6,1.0,0.8400000000000001,0.7963091395616209
+English,Expanded BM25,5,0.6,1.0,0.8400000000000001,0.7963091395616209
+Cross-lingual,Original BM25,5,0.8,1.0,0.9,0.8912185814512107
+Cross-lingual,Expanded BM25,5,0.8,1.0,0.9,0.8912185814512107

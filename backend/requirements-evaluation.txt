@@ -1,0 +1,5 @@
+# Optional utilities for legacy corpus review/collection scripts.
+# These are not needed to run the application or its test suite.
+numpy==2.4.6
+pandas==3.1.2
+requests==2.34.2

@@ -1,0 +1,128 @@
+[
+  {
+    "chunk_id": "sample_bilingual.txt_chunk_1",
+    "document_id": 1,
+    "chunk_index": 0,
+    "original_text": "This is an English paragraph for testing semantic search. یہ اردو میں ایک نمونہ پیراگراف ہے۔ Artificial Intelligence is changing the world. مصنوعی ذہانت دنیا کو تبدیل کر رہی ہے۔",
+    "normalized_text": "this is an english paragraph for testing semantic search. یہ اردو میں ایک نمونہ پیراگراف ہے۔ artificial intelligence is changing the world. مصنوعی ذہانت دنیا کو تبدیل کر رہی ہے۔",
+    "document_name": "sample_bilingual.txt",
+    "language": "mixed"
+  },
+  {
+    "chunk_id": "sample_bilingual.docx_chunk_1",
+    "document_id": 2,
+    "chunk_index": 0,
+    "original_text": "Bilingual Test Document This is an English paragraph. یہ اردو کا ایک نمونہ پیراگراف ہے۔",
+    "normalized_text": "bilingual test document this is an english paragraph. یہ اردو کا ایک نمونہ پیراگراف ہے۔",
+    "document_name": "sample_bilingual.docx",
+    "language": "mixed"
+  },
+  {
+    "chunk_id": "english_ai.txt_chunk_1",
+    "document_id": 3,
+    "chunk_index": 0,
+    "original_text": "Artificial intelligence enables computers to perform tasks that normally require human intelligence. Machine learning is an important branch of artificial intelligence. AI systems are used in healthcare, education, transportation, and scientific research.",
+    "normalized_text": "artificial intelligence enables computers to perform tasks that normally require human intelligence. machine learning is an important branch of artificial intelligence. ai systems are used in healthcare, education, transportation, and scientific research.",
+    "document_name": "english_ai.txt",
+    "language": "english"
+  },
+  {
+    "chunk_id": "urdu_ai.txt_chunk_1",
+    "document_id": 4,
+    "chunk_index": 0,
+    "original_text": "مصنوعی ذہانت کمپیوٹرز کو ایسے کام انجام دینے کے قابل بناتی ہے جن کے لیے عام طور پر انسانی ذہانت درکار ہوتی ہے۔ مشین لرننگ مصنوعی ذہانت کی ایک اہم شاخ ہے۔ مصنوعی ذہانت صحت، تعلیم، ٹرانسپورٹ اور سائنسی تحقیق میں استعمال ہوتی ہے۔",
+    "normalized_text": "مصنوعی ذہانت کمپیوٹرز کو ایسے کام انجام دینے کے قابل بناتی ہے جن کے لیے عام طور پر انسانی ذہانت درکار ہوتی ہے۔ مشین لرننگ مصنوعی ذہانت کی ایک اہم شاخ ہے۔ مصنوعی ذہانت صحت، تعلیم، ٹرانسپورٹ اور سائنسی تحقیق میں استعمال ہوتی ہے۔",
+    "document_name": "urdu_ai.txt",
+    "language": "urdu"
+  },
+  {
+    "chunk_id": "english_agriculture.txt_chunk_1",
+    "document_id": 5,
+    "chunk_index": 0,
+    "original_text": "Modern agriculture uses technology to improve crop production and reduce resource waste. Farmers use sensors, satellite images, and weather information to monitor soil conditions and crop health. Artificial intelligence can help predict crop diseases and improve irrigation decisions.",
+    "normalized_text": "modern agriculture uses technology to improve crop production and reduce resource waste. farmers use sensors, satellite images, and weather information to monitor soil conditions and crop health. artificial intelligence can help predict crop diseases and improve irrigation decisions.",
+    "document_name": "agriculture.txt",
+    "language": "english"
+  },
+  {
+    "chunk_id": "english_artificial_intelligence.txt_chunk_1",
+    "document_id": 6,
+    "chunk_index": 0,
+    "original_text": "Artificial intelligence is a branch of computer science that develops systems capable of performing tasks that normally require human intelligence. These systems can learn from data, recognize patterns, understand language, and solve problems. Artificial intelligence is used in healthcare, education, transportation, and scientific research.",
+    "normalized_text": "artificial intelligence is a branch of computer science that develops systems capable of performing tasks that normally require human intelligence. these systems can learn from data, recognize patterns, understand language, and solve problems. artificial intelligence is used in healthcare, education, transportation, and scientific research.",
+    "document_name": "artificial_intelligence.txt",
+    "language": "english"
+  },
+  {
+    "chunk_id": "english_climate_change.txt_chunk_1",
+    "document_id": 7,
+    "chunk_index": 0,
+    "original_text": "Climate change refers to long-term changes in temperature and weather patterns. Human activities such as burning fossil fuels contribute to global warming. Climate change can affect agriculture, water resources, biodiversity, and human health. Renewable energy can help reduce greenhouse gas emissions.",
+    "normalized_text": "climate change refers to long-term changes in temperature and weather patterns. human activities such as burning fossil fuels contribute to global warming. climate change can affect agriculture, water resources, biodiversity, and human health. renewable energy can help reduce greenhouse gas emissions.",
+    "document_name": "climate_change.txt",
+    "language": "english"
+  },
+  {
+    "chunk_id": "english_education.txt_chunk_1",
+    "document_id": 8,
+    "chunk_index": 0,
+    "original_text": "Technology has changed the way students learn and teachers deliver lessons. Online learning platforms provide access to educational resources from different locations. Artificial intelligence can support personalized learning by identifying student needs and recommending suitable learning materials.",
+    "normalized_text": "technology has changed the way students learn and teachers deliver lessons. online learning platforms provide access to educational resources from different locations. artificial intelligence can support personalized learning by identifying student needs and recommending suitable learning materials.",
+    "document_name": "education.txt",
+    "language": "english"
+  },
+  {
+    "chunk_id": "english_healthcare.txt_chunk_1",
+    "document_id": 9,
+    "chunk_index": 0,
+    "original_text": "Healthcare systems use modern technology to improve patient care and medical services. Artificial intelligence can help doctors analyze medical images, identify diseases, monitor patients, and support clinical decisions. Electronic health records also help hospitals manage patient information efficiently.",
+    "normalized_text": "healthcare systems use modern technology to improve patient care and medical services. artificial intelligence can help doctors analyze medical images, identify diseases, monitor patients, and support clinical decisions. electronic health records also help hospitals manage patient information efficiently.",
+    "document_name": "healthcare.txt",
+    "language": "english"
+  },
+  {
+    "chunk_id": "urdu_agriculture.txt_chunk_1",
+    "document_id": 10,
+    "chunk_index": 0,
+    "original_text": "جدید زراعت میں ٹیکنالوجی فصلوں کی پیداوار بہتر بنانے اور وسائل کے ضیاع کو کم کرنے کے لیے استعمال ہوتی ہے۔ کسان سینسرز، سیٹلائٹ تصاویر اور موسم کی معلومات کے ذریعے مٹی اور فصلوں کی حالت کا جائزہ لیتے ہیں۔ مصنوعی ذہانت فصلوں کی بیماریوں کی پیش گوئی اور آبپاشی کے بہتر فیصلوں میں مدد دے سکتی ہے۔",
+    "normalized_text": "جدید زراعت میں ٹیکنالوجی فصلوں کی پیداوار بہتر بنانے اور وسائل کے ضیاع کو کم کرنے کے لیے استعمال ہوتی ہے۔ کسان سینسرز، سیٹلائٹ تصاویر اور موسم کی معلومات کے ذریعے مٹی اور فصلوں کی حالت کا جائزہ لیتے ہیں۔ مصنوعی ذہانت فصلوں کی بیماریوں کی پیش گوئی اور آبپاشی کے بہتر فیصلوں میں مدد دے سکتی ہے۔",
+    "document_name": "agriculture.txt",
+    "language": "urdu"
+  },
+  {
+    "chunk_id": "urdu_artificial_intelligence.txt_chunk_1",
+    "document_id": 11,
+    "chunk_index": 0,
+    "original_text": "مصنوعی ذہانت کمپیوٹر سائنس کی ایک شاخ ہے جس میں ایسے نظام تیار کیے جاتے ہیں جو انسانی ذہانت سے متعلق کام انجام دے سکتے ہیں۔ یہ نظام ڈیٹا سے سیکھ سکتے ہیں، معلومات کا تجزیہ کر سکتے ہیں اور مسائل حل کر سکتے ہیں۔ مصنوعی ذہانت صحت، تعلیم، ٹرانسپورٹ اور سائنسی تحقیق میں استعمال ہوتی ہے۔",
+    "normalized_text": "مصنوعی ذہانت کمپیوٹر سائنس کی ایک شاخ ہے جس میں ایسے نظام تیار کیے جاتے ہیں جو انسانی ذہانت سے متعلق کام انجام دے سکتے ہیں۔ یہ نظام ڈیٹا سے سیکھ سکتے ہیں، معلومات کا تجزیہ کر سکتے ہیں اور مسائل حل کر سکتے ہیں۔ مصنوعی ذہانت صحت، تعلیم، ٹرانسپورٹ اور سائنسی تحقیق میں استعمال ہوتی ہے۔",
+    "document_name": "artificial_intelligence.txt",
+    "language": "urdu"
+  },
+  {
+    "chunk_id": "urdu_climate_change.txt_chunk_1",
+    "document_id": 12,
+    "chunk_index": 0,
+    "original_text": "موسمیاتی تبدیلی سے مراد درجہ حرارت اور موسم کے انداز میں طویل مدتی تبدیلیاں ہیں۔ ایندھن جلانے جیسی انسانی سرگرمیاں عالمی حدت میں اضافہ کرتی ہیں۔ موسمیاتی تبدیلی زراعت، پانی کے وسائل، حیاتیاتی تنوع اور انسانی صحت کو متاثر کر سکتی ہے۔ قابل تجدید توانائی گرین ہاؤس گیسوں کے اخراج کو کم کرنے میں مدد دے سکتی ہے۔",
+    "normalized_text": "موسمیاتی تبدیلی سے مراد درجہ حرارت اور موسم کے انداز میں طویل مدتی تبدیلیاں ہیں۔ ایندھن جلانے جیسی انسانی سرگرمیاں عالمی حدت میں اضافہ کرتی ہیں۔ موسمیاتی تبدیلی زراعت، پانی کے وسائل، حیاتیاتی تنوع اور انسانی صحت کو متاثر کر سکتی ہے۔ قابل تجدید توانائی گرین ہاؤس گیسوں کے اخراج کو کم کرنے میں مدد دے سکتی ہے۔",
+    "document_name": "climate_change.txt",
+    "language": "urdu"
+  },
+  {
+    "chunk_id": "urdu_education.txt_chunk_1",
+    "document_id": 13,
+    "chunk_index": 0,
+    "original_text": "ٹیکنالوجی نے طلبہ کے سیکھنے اور اساتذہ کے پڑھانے کے طریقوں کو تبدیل کر دیا ہے۔ آن لائن تعلیمی پلیٹ فارمز مختلف مقامات پر موجود طلبہ کو تعلیمی مواد فراہم کرتے ہیں۔ مصنوعی ذہانت طلبہ کی ضروریات کو سمجھ کر ان کے لیے مناسب تعلیمی مواد تجویز کر سکتی ہے۔",
+    "normalized_text": "ٹیکنالوجی نے طلبہ کے سیکھنے اور اساتذہ کے پڑھانے کے طریقوں کو تبدیل کر دیا ہے۔ آن لائن تعلیمی پلیٹ فارمز مختلف مقامات پر موجود طلبہ کو تعلیمی مواد فراہم کرتے ہیں۔ مصنوعی ذہانت طلبہ کی ضروریات کو سمجھ کر ان کے لیے مناسب تعلیمی مواد تجویز کر سکتی ہے۔",
+    "document_name": "education.txt",
+    "language": "urdu"
+  },
+  {
+    "chunk_id": "urdu_healthcare.txt_chunk_1",
+    "document_id": 14,
+    "chunk_index": 0,
+    "original_text": "جدید ٹیکنالوجی صحت کی سہولیات اور مریضوں کی دیکھ بھال کو بہتر بنانے میں اہم کردار ادا کرتی ہے۔ مصنوعی ذہانت ڈاکٹروں کو طبی تصاویر کا تجزیہ کرنے، بیماریوں کی شناخت کرنے اور مریضوں کی نگرانی میں مدد دے سکتی ہے۔ الیکٹرانک طبی ریکارڈ ہسپتالوں میں مریضوں کی معلومات محفوظ رکھنے میں مدد دیتے ہیں۔",
+    "normalized_text": "جدید ٹیکنالوجی صحت کی سہولیات اور مریضوں کی دیکھ بھال کو بہتر بنانے میں اہم کردار ادا کرتی ہے۔ مصنوعی ذہانت ڈاکٹروں کو طبی تصاویر کا تجزیہ کرنے، بیماریوں کی شناخت کرنے اور مریضوں کی نگرانی میں مدد دے سکتی ہے۔ الیکٹرانک طبی ریکارڈ ہسپتالوں میں مریضوں کی معلومات محفوظ رکھنے میں مدد دیتے ہیں۔",
+    "document_name": "healthcare.txt",
+    "language": "urdu"
+  }
+]

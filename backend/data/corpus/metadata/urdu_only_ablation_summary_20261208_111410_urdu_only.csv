@@ -1,0 +1,3 @@
+﻿method,query_count,mean_judged_coverage_at_5,mean_precision_at_5_lower_bound,mean_judged_pool_recall_at_5,mean_mrr_at_5,mean_ndcg_at_5_lower_bound,mean_language_compliance_at_5
+Current RRF-BM25,20,0.97,0.64,0.8725,0.8516666666666667,0.7367245715563709,0.62
+Urdu-only BM25,20,0.92,0.67,0.8691666666666666,0.885,0.7588962603146048,0.74

@@ -1,0 +1,36 @@
+Phase 1 BM25 metrics evaluation audit
+
+Validation: PASS
+- 20 unique benchmark queries.
+- 40 unique query-method summary pairs.
+- Retrieval ranks contiguous and consistent with summary counts.
+- Review contains 114 unique reviewed query/chunk pairs.
+- All 185 retrieval rows join to one reviewed grade.
+- Four approved R05 grade-1 candidates included.
+- Original 110 review rows unchanged and in order.
+- Independent per-query recalculation agrees within 1e-10.
+- Aggregate and category averages verified from per-query rows.
+- Zero-result pairs have zero-valued metrics.
+
+Row counts:
+- Benchmark queries: 20
+- Retrieval rows: 185
+- Retrieval summary rows: 40
+- Reviewed candidates: 114
+- Per-query metric rows: 40
+- Overall method rows: 2
+- Category-method rows: 8
+- Zero-result query/method pairs: R03/Original BM25, R04/Original BM25, R05/Original BM25
+
+Input SHA-256:
+- phase1_retrieval: aec9c9e1ce3b8375883a3cc0a0290541eeb052ab3a4d6b1cd883cc72d7eba184
+- phase1_summary: 72279c414365cf6d650d8543c322f850d8d78089f091a822f82927662c143457
+- phase1_review: 80c259e33a1b9846925a2518f7bb9e488afb301ef5efc40159ba8d2b2eb70c97
+- benchmark: 7afd1cb01bfedf902745de553325e3fd34d861d11b69b67aefb0bf6dfb6f42bd
+- original_review: 66992bbc311f74841f7a8586c92dcf3baddf85d2aef3cbe66efca60ecfaf074b
+
+Metrics output SHA-256:
+- bm25_20_query_metrics_phase1_per_query_20261207.csv: 35ffcbd3b3580714f833edfc95c5410ee95df16f34412db3a78e920f6deb582f
+- bm25_20_query_metrics_phase1_summary_20261207.csv: 3fddfe517f5271d8bd312b2bfc928946af023cac9c40c2d2fb5f086b618655e5
+- bm25_20_query_metrics_phase1_by_category_20261207.csv: 3fe89c3fbca26135e88dc6a6b89706aa814e3218a1a747cf5f5055cb006fbb4f
+

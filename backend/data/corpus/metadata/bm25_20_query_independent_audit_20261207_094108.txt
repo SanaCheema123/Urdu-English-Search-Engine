@@ -1,0 +1,178 @@
+Independent audit: 20-query BM25 benchmark
+Audit date: 2026-12-07
+Source result/review/metric files dated: 2026-12-06
+
+1. Overall audit status: PASS
+
+PASS means the inspected data are structurally consistent and the reported
+metrics reproduce from the retrieval results and reviewed relevance grades.
+It does not mean that expansion improves every query or establish a
+generalizable or statistically significant advantage.
+
+2. Method and metric recalculation
+
+Compared Original BM25 and Expanded BM25 for all 20 query IDs. Recomputed
+metrics from ranks 1-5 and the reviewed query/chunk relevance grades:
+- P@5 = retrieved documents graded above 0 divided by 5.
+- Judged-pool R@5 = relevant retrieved documents divided by all grade > 0
+  documents in that query's manually reviewed candidate pool.
+- MRR@5 = reciprocal of the first relevant rank in the top five, or 0.
+- nDCG@5 = DCG with gain 2^grade - 1 and discount log2(rank + 1), divided
+  by ideal DCG from the judged candidate pool's grades.
+
+Zero-result methods were treated as empty rankings. Original BM25 has zero
+retrieved results for R03, R04, and R05; the per-query metrics file records
+retrieved_count=0 for those pairs. All other query-method pairs have five
+ranked results. The nDCG ideal ranking uses the reviewed candidate pool, not
+unjudged documents from the full corpus.
+
+Per-query comparison (O/E = Original/Expanded; values rounded to 3 decimals):
+
+ID   Category       P@5 O/E   Judged R@5 O/E   MRR@5 O/E   nDCG@5 O/E
+C01  Cross-lingual  0.800/0.800  1.000/1.000  1.000/1.000  1.000/1.000
+C02  Cross-lingual  1.000/1.000  1.000/1.000  1.000/1.000  1.000/1.000
+C03  Cross-lingual  1.000/1.000  1.000/1.000  1.000/1.000  0.774/0.774
+C04  Cross-lingual  0.600/0.600  1.000/1.000  1.000/1.000  0.973/0.973
+C05  Cross-lingual  0.600/0.600  1.000/1.000  0.500/0.500  0.709/0.709
+E01  English        0.600/0.600  1.000/1.000  1.000/1.000  0.906/0.906
+E02  English        0.600/0.600  1.000/1.000  1.000/1.000  0.913/0.913
+E03  English        0.200/0.200  1.000/1.000  0.200/0.200  0.387/0.387
+E04  English        0.800/0.800  1.000/1.000  1.000/1.000  0.828/0.828
+E05  English        0.800/0.800  1.000/1.000  1.000/1.000  0.948/0.948
+R01  Roman Urdu     0.800/1.000  0.444/0.556  1.000/1.000  0.472/0.903
+R02  Roman Urdu     0.600/0.200  0.750/0.250  1.000/0.200  0.702/0.170
+R03  Roman Urdu     0.000/1.000  0.000/1.000  0.000/1.000  0.000/0.770
+R04  Roman Urdu     0.000/1.000  0.000/1.000  0.000/1.000  0.000/1.000
+R05  Roman Urdu     0.000/0.200  0.000/1.000  0.000/0.500  0.000/0.631
+U01  Urdu           0.600/0.600  1.000/1.000  1.000/1.000  0.644/0.644
+U02  Urdu           0.800/0.800  1.000/1.000  1.000/1.000  0.956/0.956
+U03  Urdu           0.600/0.600  1.000/1.000  1.000/1.000  0.952/0.952
+U04  Urdu           0.400/0.400  1.000/1.000  1.000/1.000  0.631/0.631
+U05  Urdu           0.600/0.600  1.000/1.000  1.000/1.000  0.708/0.708
+
+Per-query outcomes and largest changes (Expanded minus Original):
+- P@5: 4 improve, 15 equal, 1 worse. Largest gain: R04, +1.000.
+  Largest loss: R02, -0.400.
+- Judged-pool R@5: 4 improve, 15 equal, 1 worse. Largest gain: +1.000
+  for R03, R04, and R05. Largest loss: R02, -0.500.
+- MRR@5: 3 improve, 16 equal, 1 worse. Largest gain: +1.000 for R03 and
+  R04. Largest loss: R02, -0.800.
+- nDCG@5: 4 improve, 15 equal, 1 worse. Largest gain: R04, +1.000.
+  Largest loss: R02, -0.532124.
+
+Recomputed macro averages (Original -> Expanded; delta):
+- P@5: 0.570000 -> 0.670000 (+0.100000)
+- Judged-pool R@5: 0.809722 -> 0.940278 (+0.130556)
+- MRR@5: 0.785000 -> 0.870000 (+0.085000)
+- nDCG@5: 0.675126 -> 0.790071 (+0.114944)
+
+All 40 recomputed per-query metric values per metric agree with the stored
+per-query values within 1e-10. Independently averaged values agree with the
+stored overall and category summaries at their reported precision.
+
+3. Category-wise findings
+
+Category (5 queries each)      P@5 O/E   R@5 O/E   MRR O/E   nDCG O/E
+Roman Urdu                    0.280/0.680 0.239/0.761 0.400/0.740 0.235/0.695
+Urdu                          0.600/0.600 1.000/1.000 1.000/1.000 0.778/0.778
+English                       0.600/0.600 1.000/1.000 0.840/0.840 0.796/0.796
+Cross-lingual                 0.800/0.800 1.000/1.000 0.900/0.900 0.891/0.891
+
+The top-five chunk IDs and their ranks are identical between methods for all
+five Urdu, five English, and five Cross-lingual queries. There are no
+document-level or metric differences in those 15 query pairs. Every changed
+query is Roman Urdu.
+
+4. Roman Urdu query-level findings
+
+- R01: Expanded BM25 raises P@5 from 0.8 to 1.0, judged-pool R@5 from 4/9
+  to 5/9, and nDCG@5 from 0.472 to 0.903; MRR stays 1.0 because both methods
+  put a relevant result first. Original's relevant top-five chunks are
+  en_wiki_computer_chunk_31 (rank 1), _33 (rank 3), _45 (rank 4), and _50
+  (rank 5). Expanded retrieves five relevant Urdu chunks:
+  ur_wiki_computer_chunk_5 (rank 1), _17 (rank 2), _15 (rank 3), _14
+  (rank 4), and _1 (rank 5). It still misses four judged-relevant English
+  chunks in the pool: en_wiki_computer_chunk_33, _45, _31, and _50.
+- R02: Expanded is worse on all four metrics: P@5 0.6 -> 0.2, recall
+  3/4 -> 1/4, MRR 1.0 -> 0.2, and nDCG 0.702 -> 0.170. Original places
+  relevant chunks en_wiki_internet_chunk_33 at rank 1, _31 at rank 2, and
+  _38 at rank 5. Expanded returns only one judged-relevant chunk in the top
+  five, ur_wiki_internet_chunk_11 at rank 5, and misses those three English
+  relevant chunks.
+- R03: Original returns no results; Expanded retrieves all five judged-
+  relevant chunks. However, the only grade-2 chunk,
+  ur_wiki_agriculture_chunk_1, is at rank 4; ranks 1-3 are grade 1. This
+  is a within-pool ranking weakness despite perfect judged-pool recall.
+- R04: Original returns no results; Expanded ranks all five judged-
+  relevant, grade-2 biology chunks at ranks 1-5 (nDCG=1.0).
+- R05: Original returns no results; Expanded retrieves the sole judged-
+  relevant pool item, ur_wiki_renewable_energy_chunk_1, at rank 2. Rank 1
+  is irrelevant, giving P@5=0.2 and MRR=0.5. A one-positive-document pool
+  provides very limited evidence.
+
+Therefore expansion does not improve all five Roman Urdu queries: R02
+regresses. Gains are not confined to R01/R02: R03-R05 also improve from
+zero-result baselines, while R01 improves and R02 worsens. The change in
+Roman Urdu results is the sole source of all overall macro-metric gains.
+
+5. Metric recalculation and integrity verification
+
+- Retrieval results: 185 rows; relevance review: 110 rows; stored per-query
+  metrics: 40 rows (20 queries x 2 methods).
+- All 110 review rows have review_status=REVIEWED and grades in the valid
+  0-3 range. No retrieved result lacks a matching query/chunk judgment.
+- No duplicate retrieval query/method/chunk pairs, duplicate ranks within
+  query/method, or duplicate reviewed query/chunk pairs were found.
+- No retrieval ranks are outside 1-5. All 37 nonempty query/method rankings
+  have contiguous ranks beginning at 1. The other three pairs are empty
+  Original BM25 rankings for R03-R05, consistent with stored retrieved_count
+  values of zero; they are not interior rank gaps.
+- All 20 query IDs appear in retrieval, review, and per-query metrics.
+  Query-method coverage is exactly 20 x 2, with no duplicate pair. Category
+  and query-ID mappings are consistent across these files; no conflicting
+  mapping was found.
+- No per-query, overall-summary, or category-summary metric disagreement was
+  detected.
+
+6. Detected anomalies / matters for attention
+
+No structural or metric-integrity anomaly was detected. Results needing
+interpretive attention are R02's marked regression; the baseline's empty
+results on R03-R05; R03's grade-2 relevant item at rank 4; and R05's single
+positive judgment. These are benchmark findings, not data-integrity errors.
+
+7. Cautious research conclusion
+
+On this 20-query benchmark, Expanded BM25 has better macro P@5, judged-pool
+R@5, MRR@5, and nDCG@5. The gains arise only in Roman Urdu; the three other
+categories are unchanged, and Roman Urdu query R02 is substantially worse.
+Thus the data support a benchmark-specific observation that the tested
+expansion helps aggregate Roman Urdu retrieval here, not a consistent
+per-query improvement, statistical significance, or universal multilingual
+superiority. The small number of queries per category and manually judged,
+finite candidate pools limit the strength and scope of the conclusion.
+
+8. Recommended next step
+
+Have a second reviewer independently and blindly re-check relevance grades
+and pool coverage for R01-R05, especially the R02 alternatives and R05's
+single positive. Then evaluate on a larger, held-out, category-balanced
+query set with a documented pooling and adjudication protocol. Treat any
+significance testing as a later step after the benchmark design and sample
+size are adequate.
+
+Files inspected:
+1. backend\data\corpus\metadata\bm25_20_query_retrieval_results_20261206.csv
+2. backend\data\corpus\metadata\bm25_20_query_relevance_review_20261206.csv
+3. backend\data\corpus\metadata\bm25_20_query_metrics_per_query_20261206.csv
+4. backend\data\corpus\metadata\bm25_20_query_metrics_summary_20261206.csv
+5. backend\data\corpus\metadata\bm25_20_query_metrics_by_category_20261206.csv
+
+New file created:
+backend\data\corpus\metadata\bm25_20_query_independent_audit_20261207_094108.txt
+
+Original-file integrity:
+SHA-256 hashes of all five inspected files were captured before report
+creation and rechecked afterward; all matched. No original input/output file
+was modified. No retrieval, metric-generation, or production code was run or
+changed.

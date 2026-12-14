@@ -1,0 +1,37 @@
+﻿
+[
+  {
+    "query_id": "Q1",
+    "query": "Artificial intelligence and machine learning in healthcare and education",
+    "query_language": "english",
+    "relevant_chunk_ids": [
+      "english_ai.txt_chunk_1",
+      "urdu_ai.txt_chunk_1"
+    ]
+  },
+  {
+    "query_id": "Q2",
+    "query": "مصنوعی ذہانت اور مشین لرننگ صحت اور تعلیم میں استعمال ہوتی ہیں",
+    "query_language": "urdu",
+    "relevant_chunk_ids": [
+      "english_ai.txt_chunk_1",
+      "urdu_ai.txt_chunk_1"
+    ]
+  },
+  {
+    "query_id": "Q3",
+    "query": "Artificial intelligence enables computers to perform intelligent tasks",
+    "query_language": "english",
+    "relevant_chunk_ids": [
+      "english_ai.txt_chunk_1"
+    ]
+  },
+  {
+    "query_id": "Q4",
+    "query": "مصنوعی ذہانت کمپیوٹرز کو انسانی ذہانت والے کام کرنے کے قابل بناتی ہے",
+    "query_language": "urdu",
+    "relevant_chunk_ids": [
+      "urdu_ai.txt_chunk_1"
+    ]
+  }
+]

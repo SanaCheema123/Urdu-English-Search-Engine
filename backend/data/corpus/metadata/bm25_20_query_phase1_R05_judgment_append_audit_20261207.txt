@@ -1,0 +1,43 @@
+Phase 1 R05 relevance judgment append audit
+Date: 2026-12-07
+
+Validation results:
+- PASS: All four input files exist and match preflight SHA-256 hashes
+- PASS: Original review SHA-256 unchanged
+- PASS: Backup is byte-identical to original and contains 110 rows
+- PASS: Original 110 rows remain unchanged and in order
+- PASS: Exactly four rows appended; total row count is 114
+- PASS: Exactly the four approved unique R05 pairs were appended
+- PASS: All appended rows have grade 1 and status REVIEWED
+- PASS: No duplicate query/chunk pairs in new artifact
+- PASS: No existing row metadata, grade, note, status, or text changed
+- PASS: New artifact contains all 114 expected rows
+- PASS: Candidate corpus records are unique and match Phase 1 retrieval metadata/text.
+- PASS: R05 query and benchmark metadata verified; all four pairs were absent from original review.
+- PASS: Destinations were absent before creation; no existing artifact was overwritten.
+
+Row counts:
+- Original review rows: 110
+- Backup rows: 110
+- New artifact rows: 114
+- Appended rows: 4
+
+Approved appended candidates (grade 1):
+- R05 / ur_wiki_renewable_energy_chunk_2 ? grade 1
+- R05 / ur_wiki_renewable_energy_chunk_3 ? grade 1
+- R05 / ur_wiki_renewable_energy_chunk_4 ? grade 1
+- R05 / ur_wiki_renewable_energy_chunk_5 ? grade 1
+
+SHA-256 hashes:
+- Original review CSV: 66992bbc311f74841f7a8586c92dcf3baddf85d2aef3cbe66efca60ecfaf074b
+- Backup CSV: 66992bbc311f74841f7a8586c92dcf3baddf85d2aef3cbe66efca60ecfaf074b
+- New artifact CSV: 80c259e33a1b9846925a2518f7bb9e488afb301ef5efc40159ba8d2b2eb70c97
+- Phase 1 retrieval input: aec9c9e1ce3b8375883a3cc0a0290541eeb052ab3a4d6b1cd883cc72d7eba184
+- Corpus input: bd46cce1e711ca7e5ebb3a6df8df7f58da05609b8afda1fbd563a6f3dda6d673
+- Repaired benchmark input: 7afd1cb01bfedf902745de553325e3fd34d861d11b69b67aefb0bf6dfb6f42bd
+
+Execution/preservation:
+- No retrieval or metrics evaluation was run.
+- No retrieval, metrics, or model code was run or modified.
+- Original review, corpus, benchmark, and Phase 1 retrieval files remain unchanged.
+- No grades were assigned to candidates outside the four user-approved R05 pairs.

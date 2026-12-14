@@ -1,0 +1,401 @@
+﻿query_id,category,method,query,rank,chunk_id,document_name,document_language,score,relevance_grade,judgment_status
+R01,Roman Urdu,A_Current_RRF,computer kaise kaam karta hai,1,en_wiki_computer_chunk_31,Computer,en,0.032018442622950824,1,JUDGED
+R01,Roman Urdu,A_Current_RRF,computer kaise kaam karta hai,2,en_wiki_computer_chunk_45,Computer,en,0.029910714285714284,2,JUDGED
+R01,Roman Urdu,A_Current_RRF,computer kaise kaam karta hai,3,ur_wiki_computer_chunk_9,کمپیوٹر,ur,0.029898916088174403,1,JUDGED
+R01,Roman Urdu,A_Current_RRF,computer kaise kaam karta hai,4,ur_wiki_computer_chunk_15,کمپیوٹر,ur,0.028468607415975837,2,JUDGED
+R01,Roman Urdu,A_Current_RRF,computer kaise kaam karta hai,5,en_wiki_computer_chunk_21,Computer,en,0.02821939586645469,0,JUDGED
+R01,Roman Urdu,B_Urdu_Only,computer kaise kaam karta hai,1,ur_wiki_computer_chunk_5,کمپیوٹر,ur,21.77648668937006,2,JUDGED
+R01,Roman Urdu,B_Urdu_Only,computer kaise kaam karta hai,2,ur_wiki_computer_chunk_17,کمپیوٹر,ur,16.067550711795814,2,JUDGED
+R01,Roman Urdu,B_Urdu_Only,computer kaise kaam karta hai,3,ur_wiki_computer_chunk_15,کمپیوٹر,ur,14.569253392489458,2,JUDGED
+R01,Roman Urdu,B_Urdu_Only,computer kaise kaam karta hai,4,ur_wiki_computer_chunk_14,کمپیوٹر,ur,13.858357656579681,1,JUDGED
+R01,Roman Urdu,B_Urdu_Only,computer kaise kaam karta hai,5,ur_wiki_computer_chunk_1,کمپیوٹر,ur,13.120818824692536,2,JUDGED
+R01,Roman Urdu,C_Original_Urdu_RRF,computer kaise kaam karta hai,1,ur_wiki_computer_chunk_15,کمپیوٹر,ur,0.02442002442002442,2,JUDGED
+R01,Roman Urdu,C_Original_Urdu_RRF,computer kaise kaam karta hai,2,ur_wiki_computer_chunk_9,کمپیوٹر,ur,0.024016563146997932,1,JUDGED
+R01,Roman Urdu,C_Original_Urdu_RRF,computer kaise kaam karta hai,3,ur_wiki_internet_chunk_1,انٹرنیٹ,ur,0.02142235754675946,,UNJUDGED
+R01,Roman Urdu,C_Original_Urdu_RRF,computer kaise kaam karta hai,4,en_wiki_computer_chunk_31,Computer,en,0.01639344262295082,1,JUDGED
+R01,Roman Urdu,C_Original_Urdu_RRF,computer kaise kaam karta hai,5,ur_wiki_computer_chunk_5,کمپیوٹر,ur,0.01639344262295082,2,JUDGED
+R01,Roman Urdu,D_Weighted_RRF,computer kaise kaam karta hai,1,ur_wiki_computer_chunk_15,کمپیوٹر,ur,0.01404151404151404,2,JUDGED
+R01,Roman Urdu,D_Weighted_RRF,computer kaise kaam karta hai,2,ur_wiki_computer_chunk_9,کمپیوٹر,ur,0.013250517598343685,1,JUDGED
+R01,Roman Urdu,D_Weighted_RRF,computer kaise kaam karta hai,3,ur_wiki_computer_chunk_5,کمپیوٹر,ur,0.012295081967213115,2,JUDGED
+R01,Roman Urdu,D_Weighted_RRF,computer kaise kaam karta hai,4,ur_wiki_computer_chunk_17,کمپیوٹر,ur,0.012096774193548387,2,JUDGED
+R01,Roman Urdu,D_Weighted_RRF,computer kaise kaam karta hai,5,ur_wiki_internet_chunk_1,انٹرنیٹ,ur,0.011934536755110917,,UNJUDGED
+R02,Roman Urdu,A_Current_RRF,internet kya hai aur kaise kaam karta hai,1,en_wiki_internet_chunk_38,Internet,en,0.034150873281308065,2,JUDGED
+R02,Roman Urdu,A_Current_RRF,internet kya hai aur kaise kaam karta hai,2,en_wiki_internet_chunk_31,Internet,en,0.03402851068385873,1,JUDGED
+R02,Roman Urdu,A_Current_RRF,internet kya hai aur kaise kaam karta hai,3,en_wiki_internet_chunk_33,Internet,en,0.030919231485022868,2,JUDGED
+R02,Roman Urdu,A_Current_RRF,internet kya hai aur kaise kaam karta hai,4,en_wiki_internet_chunk_25,Internet,en,0.03087258913085652,0,JUDGED
+R02,Roman Urdu,A_Current_RRF,internet kya hai aur kaise kaam karta hai,5,en_wiki_internet_chunk_49,Internet,en,0.030849834498697534,0,JUDGED
+R02,Roman Urdu,B_Urdu_Only,internet kya hai aur kaise kaam karta hai,1,ur_wiki_computer_chunk_5,کمپیوٹر,ur,21.56370346600382,0,JUDGED
+R02,Roman Urdu,B_Urdu_Only,internet kya hai aur kaise kaam karta hai,2,ur_wiki_science_chunk_42,سائنس,ur,20.679613823173906,0,JUDGED
+R02,Roman Urdu,B_Urdu_Only,internet kya hai aur kaise kaam karta hai,3,ur_wiki_science_chunk_28,سائنس,ur,17.907181718485454,0,JUDGED
+R02,Roman Urdu,B_Urdu_Only,internet kya hai aur kaise kaam karta hai,4,ur_wiki_science_chunk_38,سائنس,ur,16.716856000137266,0,JUDGED
+R02,Roman Urdu,B_Urdu_Only,internet kya hai aur kaise kaam karta hai,5,ur_wiki_internet_chunk_11,انٹرنیٹ,ur,16.29746052632286,2,JUDGED
+R02,Roman Urdu,C_Original_Urdu_RRF,internet kya hai aur kaise kaam karta hai,1,ur_wiki_internet_chunk_11,انٹرنیٹ,ur,0.023717948717948717,2,JUDGED
+R02,Roman Urdu,C_Original_Urdu_RRF,internet kya hai aur kaise kaam karta hai,2,ur_wiki_internet_chunk_1,انٹرنیٹ,ur,0.022417153996101363,,UNJUDGED
+R02,Roman Urdu,C_Original_Urdu_RRF,internet kya hai aur kaise kaam karta hai,3,en_wiki_internet_chunk_33,Internet,en,0.020818221384012767,2,JUDGED
+R02,Roman Urdu,C_Original_Urdu_RRF,internet kya hai aur kaise kaam karta hai,4,en_wiki_internet_chunk_31,Internet,en,0.020514997170345217,1,JUDGED
+R02,Roman Urdu,C_Original_Urdu_RRF,internet kya hai aur kaise kaam karta hai,5,ur_wiki_internet_chunk_10,انٹرنیٹ,ur,0.020460358056265983,,UNJUDGED
+R02,Roman Urdu,D_Weighted_RRF,internet kya hai aur kaise kaam karta hai,1,ur_wiki_internet_chunk_11,انٹرنیٹ,ur,0.013621794871794872,2,JUDGED
+R02,Roman Urdu,D_Weighted_RRF,internet kya hai aur kaise kaam karta hai,2,ur_wiki_computer_chunk_5,کمپیوٹر,ur,0.012295081967213115,0,JUDGED
+R02,Roman Urdu,D_Weighted_RRF,internet kya hai aur kaise kaam karta hai,3,ur_wiki_internet_chunk_1,انٹرنیٹ,ur,0.012183235867446393,,UNJUDGED
+R02,Roman Urdu,D_Weighted_RRF,internet kya hai aur kaise kaam karta hai,4,ur_wiki_science_chunk_42,سائنس,ur,0.012096774193548387,0,JUDGED
+R02,Roman Urdu,D_Weighted_RRF,internet kya hai aur kaise kaam karta hai,5,ur_wiki_science_chunk_28,سائنس,ur,0.011904761904761904,0,JUDGED
+R03,Roman Urdu,A_Current_RRF,zaraat kya hai aur iski ahmiyat kya hai,1,en_wiki_education_chunk_25,Education,en,0.01639344262295082,0,JUDGED
+R03,Roman Urdu,A_Current_RRF,zaraat kya hai aur iski ahmiyat kya hai,2,ur_wiki_agriculture_chunk_9,زراعت,ur,0.01639344262295082,1,JUDGED
+R03,Roman Urdu,A_Current_RRF,zaraat kya hai aur iski ahmiyat kya hai,3,en_wiki_education_chunk_26,Education,en,0.016129032258064516,0,JUDGED
+R03,Roman Urdu,A_Current_RRF,zaraat kya hai aur iski ahmiyat kya hai,4,ur_wiki_agriculture_chunk_4,زراعت,ur,0.016129032258064516,1,JUDGED
+R03,Roman Urdu,A_Current_RRF,zaraat kya hai aur iski ahmiyat kya hai,5,en_wiki_education_chunk_42,Education,en,0.015873015873015872,0,JUDGED
+R03,Roman Urdu,B_Urdu_Only,zaraat kya hai aur iski ahmiyat kya hai,1,ur_wiki_agriculture_chunk_9,زراعت,ur,24.78758010025425,1,JUDGED
+R03,Roman Urdu,B_Urdu_Only,zaraat kya hai aur iski ahmiyat kya hai,2,ur_wiki_agriculture_chunk_4,زراعت,ur,23.726899780212722,1,JUDGED
+R03,Roman Urdu,B_Urdu_Only,zaraat kya hai aur iski ahmiyat kya hai,3,ur_wiki_agriculture_chunk_8,زراعت,ur,23.70932213065148,1,JUDGED
+R03,Roman Urdu,B_Urdu_Only,zaraat kya hai aur iski ahmiyat kya hai,4,ur_wiki_agriculture_chunk_1,زراعت,ur,23.267739366157688,2,JUDGED
+R03,Roman Urdu,B_Urdu_Only,zaraat kya hai aur iski ahmiyat kya hai,5,ur_wiki_agriculture_chunk_17,زراعت,ur,21.646969918328054,1,JUDGED
+R03,Roman Urdu,C_Original_Urdu_RRF,zaraat kya hai aur iski ahmiyat kya hai,1,ur_wiki_agriculture_chunk_9,زراعت,ur,0.01639344262295082,1,JUDGED
+R03,Roman Urdu,C_Original_Urdu_RRF,zaraat kya hai aur iski ahmiyat kya hai,2,ur_wiki_agriculture_chunk_4,زراعت,ur,0.016129032258064516,1,JUDGED
+R03,Roman Urdu,C_Original_Urdu_RRF,zaraat kya hai aur iski ahmiyat kya hai,3,ur_wiki_agriculture_chunk_8,زراعت,ur,0.015873015873015872,1,JUDGED
+R03,Roman Urdu,C_Original_Urdu_RRF,zaraat kya hai aur iski ahmiyat kya hai,4,ur_wiki_agriculture_chunk_1,زراعت,ur,0.015625,2,JUDGED
+R03,Roman Urdu,C_Original_Urdu_RRF,zaraat kya hai aur iski ahmiyat kya hai,5,ur_wiki_agriculture_chunk_17,زراعت,ur,0.015384615384615385,1,JUDGED
+R03,Roman Urdu,D_Weighted_RRF,zaraat kya hai aur iski ahmiyat kya hai,1,ur_wiki_agriculture_chunk_9,زراعت,ur,0.012295081967213115,1,JUDGED
+R03,Roman Urdu,D_Weighted_RRF,zaraat kya hai aur iski ahmiyat kya hai,2,ur_wiki_agriculture_chunk_4,زراعت,ur,0.012096774193548387,1,JUDGED
+R03,Roman Urdu,D_Weighted_RRF,zaraat kya hai aur iski ahmiyat kya hai,3,ur_wiki_agriculture_chunk_8,زراعت,ur,0.011904761904761904,1,JUDGED
+R03,Roman Urdu,D_Weighted_RRF,zaraat kya hai aur iski ahmiyat kya hai,4,ur_wiki_agriculture_chunk_1,زراعت,ur,0.01171875,2,JUDGED
+R03,Roman Urdu,D_Weighted_RRF,zaraat kya hai aur iski ahmiyat kya hai,5,ur_wiki_agriculture_chunk_17,زراعت,ur,0.011538461538461539,1,JUDGED
+R04,Roman Urdu,A_Current_RRF,hayatiyat mein kya parhaya jata hai,1,en_wiki_history_chunk_3,History,en,0.01639344262295082,0,JUDGED
+R04,Roman Urdu,A_Current_RRF,hayatiyat mein kya parhaya jata hai,2,ur_wiki_biology_chunk_3,حیاتیات,ur,0.01639344262295082,2,JUDGED
+R04,Roman Urdu,A_Current_RRF,hayatiyat mein kya parhaya jata hai,3,en_wiki_education_chunk_42,Education,en,0.016129032258064516,0,JUDGED
+R04,Roman Urdu,A_Current_RRF,hayatiyat mein kya parhaya jata hai,4,ur_wiki_biology_chunk_4,حیاتیات,ur,0.016129032258064516,2,JUDGED
+R04,Roman Urdu,A_Current_RRF,hayatiyat mein kya parhaya jata hai,5,en_wiki_education_chunk_41,Education,en,0.015873015873015872,0,JUDGED
+R04,Roman Urdu,B_Urdu_Only,hayatiyat mein kya parhaya jata hai,1,ur_wiki_biology_chunk_3,حیاتیات,ur,8.813318070943833,2,JUDGED
+R04,Roman Urdu,B_Urdu_Only,hayatiyat mein kya parhaya jata hai,2,ur_wiki_biology_chunk_4,حیاتیات,ur,8.742535885459088,2,JUDGED
+R04,Roman Urdu,B_Urdu_Only,hayatiyat mein kya parhaya jata hai,3,ur_wiki_biology_chunk_5,حیاتیات,ur,8.59841256993137,2,JUDGED
+R04,Roman Urdu,B_Urdu_Only,hayatiyat mein kya parhaya jata hai,4,ur_wiki_biology_chunk_6,حیاتیات,ur,8.56807028881664,2,JUDGED
+R04,Roman Urdu,B_Urdu_Only,hayatiyat mein kya parhaya jata hai,5,ur_wiki_biology_chunk_8,حیاتیات,ur,8.392380656142372,2,JUDGED
+R04,Roman Urdu,C_Original_Urdu_RRF,hayatiyat mein kya parhaya jata hai,1,ur_wiki_biology_chunk_3,حیاتیات,ur,0.01639344262295082,2,JUDGED
+R04,Roman Urdu,C_Original_Urdu_RRF,hayatiyat mein kya parhaya jata hai,2,ur_wiki_biology_chunk_4,حیاتیات,ur,0.016129032258064516,2,JUDGED
+R04,Roman Urdu,C_Original_Urdu_RRF,hayatiyat mein kya parhaya jata hai,3,ur_wiki_biology_chunk_5,حیاتیات,ur,0.015873015873015872,2,JUDGED
+R04,Roman Urdu,C_Original_Urdu_RRF,hayatiyat mein kya parhaya jata hai,4,ur_wiki_biology_chunk_6,حیاتیات,ur,0.015625,2,JUDGED
+R04,Roman Urdu,C_Original_Urdu_RRF,hayatiyat mein kya parhaya jata hai,5,ur_wiki_biology_chunk_8,حیاتیات,ur,0.015384615384615385,2,JUDGED
+R04,Roman Urdu,D_Weighted_RRF,hayatiyat mein kya parhaya jata hai,1,ur_wiki_biology_chunk_3,حیاتیات,ur,0.012295081967213115,2,JUDGED
+R04,Roman Urdu,D_Weighted_RRF,hayatiyat mein kya parhaya jata hai,2,ur_wiki_biology_chunk_4,حیاتیات,ur,0.012096774193548387,2,JUDGED
+R04,Roman Urdu,D_Weighted_RRF,hayatiyat mein kya parhaya jata hai,3,ur_wiki_biology_chunk_5,حیاتیات,ur,0.011904761904761904,2,JUDGED
+R04,Roman Urdu,D_Weighted_RRF,hayatiyat mein kya parhaya jata hai,4,ur_wiki_biology_chunk_6,حیاتیات,ur,0.01171875,2,JUDGED
+R04,Roman Urdu,D_Weighted_RRF,hayatiyat mein kya parhaya jata hai,5,ur_wiki_biology_chunk_8,حیاتیات,ur,0.011538461538461539,2,JUDGED
+R05,Roman Urdu,A_Current_RRF,tajdeed pazeer tawanai kya hoti hai,1,ur_wiki_energy_chunk_5,توانائی,ur,0.01869100062932662,0,JUDGED
+R05,Roman Urdu,A_Current_RRF,tajdeed pazeer tawanai kya hoti hai,2,en_wiki_renewable_energy_chunk_58,Renewable energy,en,0.01639344262295082,0,JUDGED
+R05,Roman Urdu,A_Current_RRF,tajdeed pazeer tawanai kya hoti hai,3,ur_wiki_renewable_energy_chunk_1,قابل تجدید توانائی,ur,0.01639344262295082,2,JUDGED
+R05,Roman Urdu,A_Current_RRF,tajdeed pazeer tawanai kya hoti hai,4,en_wiki_renewable_energy_chunk_1,Renewable energy,en,0.016129032258064516,2,JUDGED
+R05,Roman Urdu,A_Current_RRF,tajdeed pazeer tawanai kya hoti hai,5,ur_wiki_renewable_energy_chunk_2,قابل تجدید توانائی,ur,0.016129032258064516,1,JUDGED
+R05,Roman Urdu,B_Urdu_Only,tajdeed pazeer tawanai kya hoti hai,1,ur_wiki_renewable_energy_chunk_1,قابل تجدید توانائی,ur,31.769259987584917,2,JUDGED
+R05,Roman Urdu,B_Urdu_Only,tajdeed pazeer tawanai kya hoti hai,2,ur_wiki_renewable_energy_chunk_2,قابل تجدید توانائی,ur,25.436855424703115,1,JUDGED
+R05,Roman Urdu,B_Urdu_Only,tajdeed pazeer tawanai kya hoti hai,3,ur_wiki_renewable_energy_chunk_3,قابل تجدید توانائی,ur,24.697436976413172,1,JUDGED
+R05,Roman Urdu,B_Urdu_Only,tajdeed pazeer tawanai kya hoti hai,4,ur_wiki_renewable_energy_chunk_4,قابل تجدید توانائی,ur,24.631537031192202,1,JUDGED
+R05,Roman Urdu,B_Urdu_Only,tajdeed pazeer tawanai kya hoti hai,5,ur_wiki_renewable_energy_chunk_5,قابل تجدید توانائی,ur,20.094711339771905,1,JUDGED
+R05,Roman Urdu,C_Original_Urdu_RRF,tajdeed pazeer tawanai kya hoti hai,1,ur_wiki_renewable_energy_chunk_1,قابل تجدید توانائی,ur,0.01639344262295082,2,JUDGED
+R05,Roman Urdu,C_Original_Urdu_RRF,tajdeed pazeer tawanai kya hoti hai,2,ur_wiki_renewable_energy_chunk_2,قابل تجدید توانائی,ur,0.016129032258064516,1,JUDGED
+R05,Roman Urdu,C_Original_Urdu_RRF,tajdeed pazeer tawanai kya hoti hai,3,ur_wiki_renewable_energy_chunk_3,قابل تجدید توانائی,ur,0.015873015873015872,1,JUDGED
+R05,Roman Urdu,C_Original_Urdu_RRF,tajdeed pazeer tawanai kya hoti hai,4,ur_wiki_renewable_energy_chunk_4,قابل تجدید توانائی,ur,0.015625,1,JUDGED
+R05,Roman Urdu,C_Original_Urdu_RRF,tajdeed pazeer tawanai kya hoti hai,5,ur_wiki_renewable_energy_chunk_5,قابل تجدید توانائی,ur,0.015384615384615385,1,JUDGED
+R05,Roman Urdu,D_Weighted_RRF,tajdeed pazeer tawanai kya hoti hai,1,ur_wiki_renewable_energy_chunk_1,قابل تجدید توانائی,ur,0.012295081967213115,2,JUDGED
+R05,Roman Urdu,D_Weighted_RRF,tajdeed pazeer tawanai kya hoti hai,2,ur_wiki_renewable_energy_chunk_2,قابل تجدید توانائی,ur,0.012096774193548387,1,JUDGED
+R05,Roman Urdu,D_Weighted_RRF,tajdeed pazeer tawanai kya hoti hai,3,ur_wiki_renewable_energy_chunk_3,قابل تجدید توانائی,ur,0.011904761904761904,1,JUDGED
+R05,Roman Urdu,D_Weighted_RRF,tajdeed pazeer tawanai kya hoti hai,4,ur_wiki_renewable_energy_chunk_4,قابل تجدید توانائی,ur,0.01171875,1,JUDGED
+R05,Roman Urdu,D_Weighted_RRF,tajdeed pazeer tawanai kya hoti hai,5,ur_wiki_renewable_energy_chunk_5,قابل تجدید توانائی,ur,0.011538461538461539,1,JUDGED
+U01,Urdu,A_Current_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,1,ur_wiki_science_chunk_42,سائنس,ur,21.636389549485436,1,JUDGED
+U01,Urdu,A_Current_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,2,ur_wiki_biology_chunk_2,حیاتیات,ur,18.18496232682115,0,JUDGED
+U01,Urdu,A_Current_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,3,ur_wiki_science_chunk_16,سائنس,ur,18.05281546623225,1,JUDGED
+U01,Urdu,A_Current_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,4,ur_wiki_science_chunk_44,سائنس,ur,17.288805827090062,0,JUDGED
+U01,Urdu,A_Current_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,5,ur_wiki_science_chunk_38,سائنس,ur,17.26103943867513,2,JUDGED
+U01,Urdu,B_Urdu_Only,سائنس میں سائنسی طریقہ کار کیا ہے؟,1,ur_wiki_science_chunk_42,سائنس,ur,21.636389549485436,1,JUDGED
+U01,Urdu,B_Urdu_Only,سائنس میں سائنسی طریقہ کار کیا ہے؟,2,ur_wiki_biology_chunk_2,حیاتیات,ur,18.18496232682115,0,JUDGED
+U01,Urdu,B_Urdu_Only,سائنس میں سائنسی طریقہ کار کیا ہے؟,3,ur_wiki_science_chunk_16,سائنس,ur,18.05281546623225,1,JUDGED
+U01,Urdu,B_Urdu_Only,سائنس میں سائنسی طریقہ کار کیا ہے؟,4,ur_wiki_science_chunk_44,سائنس,ur,17.288805827090062,0,JUDGED
+U01,Urdu,B_Urdu_Only,سائنس میں سائنسی طریقہ کار کیا ہے؟,5,ur_wiki_science_chunk_38,سائنس,ur,17.26103943867513,2,JUDGED
+U01,Urdu,C_Original_Urdu_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,1,ur_wiki_science_chunk_42,سائنس,ur,21.636389549485436,1,JUDGED
+U01,Urdu,C_Original_Urdu_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,2,ur_wiki_biology_chunk_2,حیاتیات,ur,18.18496232682115,0,JUDGED
+U01,Urdu,C_Original_Urdu_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,3,ur_wiki_science_chunk_16,سائنس,ur,18.05281546623225,1,JUDGED
+U01,Urdu,C_Original_Urdu_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,4,ur_wiki_science_chunk_44,سائنس,ur,17.288805827090062,0,JUDGED
+U01,Urdu,C_Original_Urdu_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,5,ur_wiki_science_chunk_38,سائنس,ur,17.26103943867513,2,JUDGED
+U01,Urdu,D_Weighted_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,1,ur_wiki_science_chunk_42,سائنس,ur,21.636389549485436,1,JUDGED
+U01,Urdu,D_Weighted_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,2,ur_wiki_biology_chunk_2,حیاتیات,ur,18.18496232682115,0,JUDGED
+U01,Urdu,D_Weighted_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,3,ur_wiki_science_chunk_16,سائنس,ur,18.05281546623225,1,JUDGED
+U01,Urdu,D_Weighted_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,4,ur_wiki_science_chunk_44,سائنس,ur,17.288805827090062,0,JUDGED
+U01,Urdu,D_Weighted_RRF,سائنس میں سائنسی طریقہ کار کیا ہے؟,5,ur_wiki_science_chunk_38,سائنس,ur,17.26103943867513,2,JUDGED
+U02,Urdu,A_Current_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,1,ur_wiki_energy_chunk_1,توانائی,ur,26.654723837447985,2,JUDGED
+U02,Urdu,A_Current_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,2,ur_wiki_energy_chunk_3,توانائی,ur,24.803465285573388,2,JUDGED
+U02,Urdu,A_Current_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,3,ur_wiki_history_chunk_5,تاریخ,ur,24.686177552216932,0,JUDGED
+U02,Urdu,A_Current_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,4,ur_wiki_energy_chunk_2,توانائی,ur,22.794263440501478,2,JUDGED
+U02,Urdu,A_Current_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,5,ur_wiki_energy_chunk_4,توانائی,ur,20.80562484844971,2,JUDGED
+U02,Urdu,B_Urdu_Only,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,1,ur_wiki_energy_chunk_1,توانائی,ur,26.654723837447985,2,JUDGED
+U02,Urdu,B_Urdu_Only,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,2,ur_wiki_energy_chunk_3,توانائی,ur,24.803465285573388,2,JUDGED
+U02,Urdu,B_Urdu_Only,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,3,ur_wiki_history_chunk_5,تاریخ,ur,24.686177552216932,0,JUDGED
+U02,Urdu,B_Urdu_Only,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,4,ur_wiki_energy_chunk_2,توانائی,ur,22.794263440501478,2,JUDGED
+U02,Urdu,B_Urdu_Only,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,5,ur_wiki_energy_chunk_4,توانائی,ur,20.80562484844971,2,JUDGED
+U02,Urdu,C_Original_Urdu_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,1,ur_wiki_energy_chunk_1,توانائی,ur,26.654723837447985,2,JUDGED
+U02,Urdu,C_Original_Urdu_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,2,ur_wiki_energy_chunk_3,توانائی,ur,24.803465285573388,2,JUDGED
+U02,Urdu,C_Original_Urdu_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,3,ur_wiki_history_chunk_5,تاریخ,ur,24.686177552216932,0,JUDGED
+U02,Urdu,C_Original_Urdu_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,4,ur_wiki_energy_chunk_2,توانائی,ur,22.794263440501478,2,JUDGED
+U02,Urdu,C_Original_Urdu_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,5,ur_wiki_energy_chunk_4,توانائی,ur,20.80562484844971,2,JUDGED
+U02,Urdu,D_Weighted_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,1,ur_wiki_energy_chunk_1,توانائی,ur,26.654723837447985,2,JUDGED
+U02,Urdu,D_Weighted_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,2,ur_wiki_energy_chunk_3,توانائی,ur,24.803465285573388,2,JUDGED
+U02,Urdu,D_Weighted_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,3,ur_wiki_history_chunk_5,تاریخ,ur,24.686177552216932,0,JUDGED
+U02,Urdu,D_Weighted_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,4,ur_wiki_energy_chunk_2,توانائی,ur,22.794263440501478,2,JUDGED
+U02,Urdu,D_Weighted_RRF,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,5,ur_wiki_energy_chunk_4,توانائی,ur,20.80562484844971,2,JUDGED
+U03,Urdu,A_Current_RRF,تعلیم سے کیا مراد ہے؟,1,ur_wiki_education_chunk_1,تعلیم,ur,15.687080119270043,2,JUDGED
+U03,Urdu,A_Current_RRF,تعلیم سے کیا مراد ہے؟,2,ur_wiki_history_chunk_5,تاریخ,ur,14.815587176918793,0,JUDGED
+U03,Urdu,A_Current_RRF,تعلیم سے کیا مراد ہے؟,3,ur_wiki_education_chunk_3,تعلیم,ur,10.159075847133476,1,JUDGED
+U03,Urdu,A_Current_RRF,تعلیم سے کیا مراد ہے؟,4,ur_wiki_education_chunk_2,تعلیم,ur,9.631348926118278,1,JUDGED
+U03,Urdu,A_Current_RRF,تعلیم سے کیا مراد ہے؟,5,ur_wiki_biology_chunk_37,حیاتیات,ur,9.542410624948122,0,JUDGED
+U03,Urdu,B_Urdu_Only,تعلیم سے کیا مراد ہے؟,1,ur_wiki_education_chunk_1,تعلیم,ur,15.687080119270043,2,JUDGED
+U03,Urdu,B_Urdu_Only,تعلیم سے کیا مراد ہے؟,2,ur_wiki_history_chunk_5,تاریخ,ur,14.815587176918793,0,JUDGED
+U03,Urdu,B_Urdu_Only,تعلیم سے کیا مراد ہے؟,3,ur_wiki_education_chunk_3,تعلیم,ur,10.159075847133476,1,JUDGED
+U03,Urdu,B_Urdu_Only,تعلیم سے کیا مراد ہے؟,4,ur_wiki_education_chunk_2,تعلیم,ur,9.631348926118278,1,JUDGED
+U03,Urdu,B_Urdu_Only,تعلیم سے کیا مراد ہے؟,5,ur_wiki_biology_chunk_37,حیاتیات,ur,9.542410624948122,0,JUDGED
+U03,Urdu,C_Original_Urdu_RRF,تعلیم سے کیا مراد ہے؟,1,ur_wiki_education_chunk_1,تعلیم,ur,15.687080119270043,2,JUDGED
+U03,Urdu,C_Original_Urdu_RRF,تعلیم سے کیا مراد ہے؟,2,ur_wiki_history_chunk_5,تاریخ,ur,14.815587176918793,0,JUDGED
+U03,Urdu,C_Original_Urdu_RRF,تعلیم سے کیا مراد ہے؟,3,ur_wiki_education_chunk_3,تعلیم,ur,10.159075847133476,1,JUDGED
+U03,Urdu,C_Original_Urdu_RRF,تعلیم سے کیا مراد ہے؟,4,ur_wiki_education_chunk_2,تعلیم,ur,9.631348926118278,1,JUDGED
+U03,Urdu,C_Original_Urdu_RRF,تعلیم سے کیا مراد ہے؟,5,ur_wiki_biology_chunk_37,حیاتیات,ur,9.542410624948122,0,JUDGED
+U03,Urdu,D_Weighted_RRF,تعلیم سے کیا مراد ہے؟,1,ur_wiki_education_chunk_1,تعلیم,ur,15.687080119270043,2,JUDGED
+U03,Urdu,D_Weighted_RRF,تعلیم سے کیا مراد ہے؟,2,ur_wiki_history_chunk_5,تاریخ,ur,14.815587176918793,0,JUDGED
+U03,Urdu,D_Weighted_RRF,تعلیم سے کیا مراد ہے؟,3,ur_wiki_education_chunk_3,تعلیم,ur,10.159075847133476,1,JUDGED
+U03,Urdu,D_Weighted_RRF,تعلیم سے کیا مراد ہے؟,4,ur_wiki_education_chunk_2,تعلیم,ur,9.631348926118278,1,JUDGED
+U03,Urdu,D_Weighted_RRF,تعلیم سے کیا مراد ہے؟,5,ur_wiki_biology_chunk_37,حیاتیات,ur,9.542410624948122,0,JUDGED
+U04,Urdu,A_Current_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,1,ur_wiki_history_chunk_5,تاریخ,ur,19.946890583926113,1,JUDGED
+U04,Urdu,A_Current_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,2,ur_wiki_biology_chunk_12,حیاتیات,ur,15.149105072763764,0,JUDGED
+U04,Urdu,A_Current_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,3,ur_wiki_biology_chunk_13,حیاتیات,ur,14.69940499852525,0,JUDGED
+U04,Urdu,A_Current_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,4,ur_wiki_history_chunk_2,تاریخ,ur,14.011124183098367,2,JUDGED
+U04,Urdu,A_Current_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,5,ur_wiki_biology_chunk_40,حیاتیات,ur,12.460448515370224,0,JUDGED
+U04,Urdu,B_Urdu_Only,تاریخ کا مطالعہ کیوں اہم ہے؟,1,ur_wiki_history_chunk_5,تاریخ,ur,19.946890583926113,1,JUDGED
+U04,Urdu,B_Urdu_Only,تاریخ کا مطالعہ کیوں اہم ہے؟,2,ur_wiki_biology_chunk_12,حیاتیات,ur,15.149105072763764,0,JUDGED
+U04,Urdu,B_Urdu_Only,تاریخ کا مطالعہ کیوں اہم ہے؟,3,ur_wiki_biology_chunk_13,حیاتیات,ur,14.69940499852525,0,JUDGED
+U04,Urdu,B_Urdu_Only,تاریخ کا مطالعہ کیوں اہم ہے؟,4,ur_wiki_history_chunk_2,تاریخ,ur,14.011124183098367,2,JUDGED
+U04,Urdu,B_Urdu_Only,تاریخ کا مطالعہ کیوں اہم ہے؟,5,ur_wiki_biology_chunk_40,حیاتیات,ur,12.460448515370224,0,JUDGED
+U04,Urdu,C_Original_Urdu_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,1,ur_wiki_history_chunk_5,تاریخ,ur,19.946890583926113,1,JUDGED
+U04,Urdu,C_Original_Urdu_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,2,ur_wiki_biology_chunk_12,حیاتیات,ur,15.149105072763764,0,JUDGED
+U04,Urdu,C_Original_Urdu_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,3,ur_wiki_biology_chunk_13,حیاتیات,ur,14.69940499852525,0,JUDGED
+U04,Urdu,C_Original_Urdu_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,4,ur_wiki_history_chunk_2,تاریخ,ur,14.011124183098367,2,JUDGED
+U04,Urdu,C_Original_Urdu_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,5,ur_wiki_biology_chunk_40,حیاتیات,ur,12.460448515370224,0,JUDGED
+U04,Urdu,D_Weighted_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,1,ur_wiki_history_chunk_5,تاریخ,ur,19.946890583926113,1,JUDGED
+U04,Urdu,D_Weighted_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,2,ur_wiki_biology_chunk_12,حیاتیات,ur,15.149105072763764,0,JUDGED
+U04,Urdu,D_Weighted_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,3,ur_wiki_biology_chunk_13,حیاتیات,ur,14.69940499852525,0,JUDGED
+U04,Urdu,D_Weighted_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,4,ur_wiki_history_chunk_2,تاریخ,ur,14.011124183098367,2,JUDGED
+U04,Urdu,D_Weighted_RRF,تاریخ کا مطالعہ کیوں اہم ہے؟,5,ur_wiki_biology_chunk_40,حیاتیات,ur,12.460448515370224,0,JUDGED
+U05,Urdu,A_Current_RRF,مصنوعی ذہانت کیا ہے؟,1,ur_wiki_artificial_intelligence_chunk_2,مصنوعی ذہانت,ur,17.01235340901499,1,JUDGED
+U05,Urdu,A_Current_RRF,مصنوعی ذہانت کیا ہے؟,2,ur_wiki_artificial_intelligence_chunk_3,مصنوعی ذہانت,ur,16.43093819911222,1,JUDGED
+U05,Urdu,A_Current_RRF,مصنوعی ذہانت کیا ہے؟,3,ur_wiki_artificial_intelligence_chunk_4,مصنوعی ذہانت,ur,15.916536665733119,0,JUDGED
+U05,Urdu,A_Current_RRF,مصنوعی ذہانت کیا ہے؟,4,ur_wiki_artificial_intelligence_chunk_1,مصنوعی ذہانت,ur,15.37252937047846,2,JUDGED
+U05,Urdu,A_Current_RRF,مصنوعی ذہانت کیا ہے؟,5,ur_wiki_history_chunk_5,تاریخ,ur,12.502866898277158,0,JUDGED
+U05,Urdu,B_Urdu_Only,مصنوعی ذہانت کیا ہے؟,1,ur_wiki_artificial_intelligence_chunk_2,مصنوعی ذہانت,ur,17.01235340901499,1,JUDGED
+U05,Urdu,B_Urdu_Only,مصنوعی ذہانت کیا ہے؟,2,ur_wiki_artificial_intelligence_chunk_3,مصنوعی ذہانت,ur,16.43093819911222,1,JUDGED
+U05,Urdu,B_Urdu_Only,مصنوعی ذہانت کیا ہے؟,3,ur_wiki_artificial_intelligence_chunk_4,مصنوعی ذہانت,ur,15.916536665733119,0,JUDGED
+U05,Urdu,B_Urdu_Only,مصنوعی ذہانت کیا ہے؟,4,ur_wiki_artificial_intelligence_chunk_1,مصنوعی ذہانت,ur,15.37252937047846,2,JUDGED
+U05,Urdu,B_Urdu_Only,مصنوعی ذہانت کیا ہے؟,5,ur_wiki_history_chunk_5,تاریخ,ur,12.502866898277158,0,JUDGED
+U05,Urdu,C_Original_Urdu_RRF,مصنوعی ذہانت کیا ہے؟,1,ur_wiki_artificial_intelligence_chunk_2,مصنوعی ذہانت,ur,17.01235340901499,1,JUDGED
+U05,Urdu,C_Original_Urdu_RRF,مصنوعی ذہانت کیا ہے؟,2,ur_wiki_artificial_intelligence_chunk_3,مصنوعی ذہانت,ur,16.43093819911222,1,JUDGED
+U05,Urdu,C_Original_Urdu_RRF,مصنوعی ذہانت کیا ہے؟,3,ur_wiki_artificial_intelligence_chunk_4,مصنوعی ذہانت,ur,15.916536665733119,0,JUDGED
+U05,Urdu,C_Original_Urdu_RRF,مصنوعی ذہانت کیا ہے؟,4,ur_wiki_artificial_intelligence_chunk_1,مصنوعی ذہانت,ur,15.37252937047846,2,JUDGED
+U05,Urdu,C_Original_Urdu_RRF,مصنوعی ذہانت کیا ہے؟,5,ur_wiki_history_chunk_5,تاریخ,ur,12.502866898277158,0,JUDGED
+U05,Urdu,D_Weighted_RRF,مصنوعی ذہانت کیا ہے؟,1,ur_wiki_artificial_intelligence_chunk_2,مصنوعی ذہانت,ur,17.01235340901499,1,JUDGED
+U05,Urdu,D_Weighted_RRF,مصنوعی ذہانت کیا ہے؟,2,ur_wiki_artificial_intelligence_chunk_3,مصنوعی ذہانت,ur,16.43093819911222,1,JUDGED
+U05,Urdu,D_Weighted_RRF,مصنوعی ذہانت کیا ہے؟,3,ur_wiki_artificial_intelligence_chunk_4,مصنوعی ذہانت,ur,15.916536665733119,0,JUDGED
+U05,Urdu,D_Weighted_RRF,مصنوعی ذہانت کیا ہے؟,4,ur_wiki_artificial_intelligence_chunk_1,مصنوعی ذہانت,ur,15.37252937047846,2,JUDGED
+U05,Urdu,D_Weighted_RRF,مصنوعی ذہانت کیا ہے؟,5,ur_wiki_history_chunk_5,تاریخ,ur,12.502866898277158,0,JUDGED
+E01,English,A_Current_RRF,What is biology and what does it study?,1,en_wiki_biology_chunk_7,Biology,en,17.033038488827607,2,JUDGED
+E01,English,A_Current_RRF,What is biology and what does it study?,2,en_wiki_artificial_intelligence_chunk_78,Artificial intelligence,en,16.664115467019965,0,JUDGED
+E01,English,A_Current_RRF,What is biology and what does it study?,3,en_wiki_biology_chunk_6,Biology,en,16.480208608191127,2,JUDGED
+E01,English,A_Current_RRF,What is biology and what does it study?,4,en_wiki_biology_chunk_9,Biology,en,16.057801165901193,2,JUDGED
+E01,English,A_Current_RRF,What is biology and what does it study?,5,en_wiki_energy_chunk_26,Energy,en,15.501275860873738,0,JUDGED
+E01,English,B_Urdu_Only,What is biology and what does it study?,1,en_wiki_biology_chunk_7,Biology,en,17.033038488827607,2,JUDGED
+E01,English,B_Urdu_Only,What is biology and what does it study?,2,en_wiki_artificial_intelligence_chunk_78,Artificial intelligence,en,16.664115467019965,0,JUDGED
+E01,English,B_Urdu_Only,What is biology and what does it study?,3,en_wiki_biology_chunk_6,Biology,en,16.480208608191127,2,JUDGED
+E01,English,B_Urdu_Only,What is biology and what does it study?,4,en_wiki_biology_chunk_9,Biology,en,16.057801165901193,2,JUDGED
+E01,English,B_Urdu_Only,What is biology and what does it study?,5,en_wiki_energy_chunk_26,Energy,en,15.501275860873738,0,JUDGED
+E01,English,C_Original_Urdu_RRF,What is biology and what does it study?,1,en_wiki_biology_chunk_7,Biology,en,17.033038488827607,2,JUDGED
+E01,English,C_Original_Urdu_RRF,What is biology and what does it study?,2,en_wiki_artificial_intelligence_chunk_78,Artificial intelligence,en,16.664115467019965,0,JUDGED
+E01,English,C_Original_Urdu_RRF,What is biology and what does it study?,3,en_wiki_biology_chunk_6,Biology,en,16.480208608191127,2,JUDGED
+E01,English,C_Original_Urdu_RRF,What is biology and what does it study?,4,en_wiki_biology_chunk_9,Biology,en,16.057801165901193,2,JUDGED
+E01,English,C_Original_Urdu_RRF,What is biology and what does it study?,5,en_wiki_energy_chunk_26,Energy,en,15.501275860873738,0,JUDGED
+E01,English,D_Weighted_RRF,What is biology and what does it study?,1,en_wiki_biology_chunk_7,Biology,en,17.033038488827607,2,JUDGED
+E01,English,D_Weighted_RRF,What is biology and what does it study?,2,en_wiki_artificial_intelligence_chunk_78,Artificial intelligence,en,16.664115467019965,0,JUDGED
+E01,English,D_Weighted_RRF,What is biology and what does it study?,3,en_wiki_biology_chunk_6,Biology,en,16.480208608191127,2,JUDGED
+E01,English,D_Weighted_RRF,What is biology and what does it study?,4,en_wiki_biology_chunk_9,Biology,en,16.057801165901193,2,JUDGED
+E01,English,D_Weighted_RRF,What is biology and what does it study?,5,en_wiki_energy_chunk_26,Energy,en,15.501275860873738,0,JUDGED
+E02,English,A_Current_RRF,How does the internet connect computers?,1,en_wiki_internet_chunk_38,Internet,en,13.704670932558578,2,JUDGED
+E02,English,A_Current_RRF,How does the internet connect computers?,2,en_wiki_internet_chunk_16,Internet,en,13.33510343996346,1,JUDGED
+E02,English,A_Current_RRF,How does the internet connect computers?,3,en_wiki_internet_chunk_12,Internet,en,13.072357131523926,0,JUDGED
+E02,English,A_Current_RRF,How does the internet connect computers?,4,en_wiki_internet_chunk_37,Internet,en,12.514363423809092,2,JUDGED
+E02,English,A_Current_RRF,How does the internet connect computers?,5,en_wiki_internet_chunk_13,Internet,en,10.86223790369937,0,JUDGED
+E02,English,B_Urdu_Only,How does the internet connect computers?,1,en_wiki_internet_chunk_38,Internet,en,13.704670932558578,2,JUDGED
+E02,English,B_Urdu_Only,How does the internet connect computers?,2,en_wiki_internet_chunk_16,Internet,en,13.33510343996346,1,JUDGED
+E02,English,B_Urdu_Only,How does the internet connect computers?,3,en_wiki_internet_chunk_12,Internet,en,13.072357131523926,0,JUDGED
+E02,English,B_Urdu_Only,How does the internet connect computers?,4,en_wiki_internet_chunk_37,Internet,en,12.514363423809092,2,JUDGED
+E02,English,B_Urdu_Only,How does the internet connect computers?,5,en_wiki_internet_chunk_13,Internet,en,10.86223790369937,0,JUDGED
+E02,English,C_Original_Urdu_RRF,How does the internet connect computers?,1,en_wiki_internet_chunk_38,Internet,en,13.704670932558578,2,JUDGED
+E02,English,C_Original_Urdu_RRF,How does the internet connect computers?,2,en_wiki_internet_chunk_16,Internet,en,13.33510343996346,1,JUDGED
+E02,English,C_Original_Urdu_RRF,How does the internet connect computers?,3,en_wiki_internet_chunk_12,Internet,en,13.072357131523926,0,JUDGED
+E02,English,C_Original_Urdu_RRF,How does the internet connect computers?,4,en_wiki_internet_chunk_37,Internet,en,12.514363423809092,2,JUDGED
+E02,English,C_Original_Urdu_RRF,How does the internet connect computers?,5,en_wiki_internet_chunk_13,Internet,en,10.86223790369937,0,JUDGED
+E02,English,D_Weighted_RRF,How does the internet connect computers?,1,en_wiki_internet_chunk_38,Internet,en,13.704670932558578,2,JUDGED
+E02,English,D_Weighted_RRF,How does the internet connect computers?,2,en_wiki_internet_chunk_16,Internet,en,13.33510343996346,1,JUDGED
+E02,English,D_Weighted_RRF,How does the internet connect computers?,3,en_wiki_internet_chunk_12,Internet,en,13.072357131523926,0,JUDGED
+E02,English,D_Weighted_RRF,How does the internet connect computers?,4,en_wiki_internet_chunk_37,Internet,en,12.514363423809092,2,JUDGED
+E02,English,D_Weighted_RRF,How does the internet connect computers?,5,en_wiki_internet_chunk_13,Internet,en,10.86223790369937,0,JUDGED
+E03,English,A_Current_RRF,What is agriculture and how did it support civilization?,1,en_wiki_education_chunk_42,Education,en,14.64886204784323,0,JUDGED
+E03,English,A_Current_RRF,What is agriculture and how did it support civilization?,2,en_wiki_education_chunk_41,Education,en,13.975737951141808,0,JUDGED
+E03,English,A_Current_RRF,What is agriculture and how did it support civilization?,3,en_wiki_history_chunk_8,History,en,13.959665551807596,0,JUDGED
+E03,English,A_Current_RRF,What is agriculture and how did it support civilization?,4,en_wiki_education_chunk_43,Education,en,13.445061066248877,0,JUDGED
+E03,English,A_Current_RRF,What is agriculture and how did it support civilization?,5,en_wiki_water_chunk_28,Water,en,13.279923642268153,1,JUDGED
+E03,English,B_Urdu_Only,What is agriculture and how did it support civilization?,1,en_wiki_education_chunk_42,Education,en,14.64886204784323,0,JUDGED
+E03,English,B_Urdu_Only,What is agriculture and how did it support civilization?,2,en_wiki_education_chunk_41,Education,en,13.975737951141808,0,JUDGED
+E03,English,B_Urdu_Only,What is agriculture and how did it support civilization?,3,en_wiki_history_chunk_8,History,en,13.959665551807596,0,JUDGED
+E03,English,B_Urdu_Only,What is agriculture and how did it support civilization?,4,en_wiki_education_chunk_43,Education,en,13.445061066248877,0,JUDGED
+E03,English,B_Urdu_Only,What is agriculture and how did it support civilization?,5,en_wiki_water_chunk_28,Water,en,13.279923642268153,1,JUDGED
+E03,English,C_Original_Urdu_RRF,What is agriculture and how did it support civilization?,1,en_wiki_education_chunk_42,Education,en,14.64886204784323,0,JUDGED
+E03,English,C_Original_Urdu_RRF,What is agriculture and how did it support civilization?,2,en_wiki_education_chunk_41,Education,en,13.975737951141808,0,JUDGED
+E03,English,C_Original_Urdu_RRF,What is agriculture and how did it support civilization?,3,en_wiki_history_chunk_8,History,en,13.959665551807596,0,JUDGED
+E03,English,C_Original_Urdu_RRF,What is agriculture and how did it support civilization?,4,en_wiki_education_chunk_43,Education,en,13.445061066248877,0,JUDGED
+E03,English,C_Original_Urdu_RRF,What is agriculture and how did it support civilization?,5,en_wiki_water_chunk_28,Water,en,13.279923642268153,1,JUDGED
+E03,English,D_Weighted_RRF,What is agriculture and how did it support civilization?,1,en_wiki_education_chunk_42,Education,en,14.64886204784323,0,JUDGED
+E03,English,D_Weighted_RRF,What is agriculture and how did it support civilization?,2,en_wiki_education_chunk_41,Education,en,13.975737951141808,0,JUDGED
+E03,English,D_Weighted_RRF,What is agriculture and how did it support civilization?,3,en_wiki_history_chunk_8,History,en,13.959665551807596,0,JUDGED
+E03,English,D_Weighted_RRF,What is agriculture and how did it support civilization?,4,en_wiki_education_chunk_43,Education,en,13.445061066248877,0,JUDGED
+E03,English,D_Weighted_RRF,What is agriculture and how did it support civilization?,5,en_wiki_water_chunk_28,Water,en,13.279923642268153,1,JUDGED
+E04,English,A_Current_RRF,What is the scientific method?,1,en_wiki_science_chunk_31,Science,en,17.387681236968625,1,JUDGED
+E04,English,A_Current_RRF,What is the scientific method?,2,en_wiki_science_chunk_26,Science,en,16.238046788802336,2,JUDGED
+E04,English,A_Current_RRF,What is the scientific method?,3,en_wiki_science_chunk_1,Science,en,14.06947530746288,2,JUDGED
+E04,English,A_Current_RRF,What is the scientific method?,4,en_wiki_science_chunk_29,Science,en,13.981826682044275,1,JUDGED
+E04,English,A_Current_RRF,What is the scientific method?,5,en_wiki_science_chunk_40,Science,en,13.344737075018243,0,JUDGED
+E04,English,B_Urdu_Only,What is the scientific method?,1,en_wiki_science_chunk_31,Science,en,17.387681236968625,1,JUDGED
+E04,English,B_Urdu_Only,What is the scientific method?,2,en_wiki_science_chunk_26,Science,en,16.238046788802336,2,JUDGED
+E04,English,B_Urdu_Only,What is the scientific method?,3,en_wiki_science_chunk_1,Science,en,14.06947530746288,2,JUDGED
+E04,English,B_Urdu_Only,What is the scientific method?,4,en_wiki_science_chunk_29,Science,en,13.981826682044275,1,JUDGED
+E04,English,B_Urdu_Only,What is the scientific method?,5,en_wiki_science_chunk_40,Science,en,13.344737075018243,0,JUDGED
+E04,English,C_Original_Urdu_RRF,What is the scientific method?,1,en_wiki_science_chunk_31,Science,en,17.387681236968625,1,JUDGED
+E04,English,C_Original_Urdu_RRF,What is the scientific method?,2,en_wiki_science_chunk_26,Science,en,16.238046788802336,2,JUDGED
+E04,English,C_Original_Urdu_RRF,What is the scientific method?,3,en_wiki_science_chunk_1,Science,en,14.06947530746288,2,JUDGED
+E04,English,C_Original_Urdu_RRF,What is the scientific method?,4,en_wiki_science_chunk_29,Science,en,13.981826682044275,1,JUDGED
+E04,English,C_Original_Urdu_RRF,What is the scientific method?,5,en_wiki_science_chunk_40,Science,en,13.344737075018243,0,JUDGED
+E04,English,D_Weighted_RRF,What is the scientific method?,1,en_wiki_science_chunk_31,Science,en,17.387681236968625,1,JUDGED
+E04,English,D_Weighted_RRF,What is the scientific method?,2,en_wiki_science_chunk_26,Science,en,16.238046788802336,2,JUDGED
+E04,English,D_Weighted_RRF,What is the scientific method?,3,en_wiki_science_chunk_1,Science,en,14.06947530746288,2,JUDGED
+E04,English,D_Weighted_RRF,What is the scientific method?,4,en_wiki_science_chunk_29,Science,en,13.981826682044275,1,JUDGED
+E04,English,D_Weighted_RRF,What is the scientific method?,5,en_wiki_science_chunk_40,Science,en,13.344737075018243,0,JUDGED
+E05,English,A_Current_RRF,What are renewable energy sources?,1,en_wiki_renewable_energy_chunk_1,Renewable energy,en,14.616857101689893,2,JUDGED
+E05,English,A_Current_RRF,What are renewable energy sources?,2,en_wiki_renewable_energy_chunk_6,Renewable energy,en,14.53744206125753,1,JUDGED
+E05,English,A_Current_RRF,What are renewable energy sources?,3,en_wiki_renewable_energy_chunk_4,Renewable energy,en,14.17148644953518,2,JUDGED
+E05,English,A_Current_RRF,What are renewable energy sources?,4,en_wiki_renewable_energy_chunk_58,Renewable energy,en,13.618925588688464,0,JUDGED
+E05,English,A_Current_RRF,What are renewable energy sources?,5,en_wiki_renewable_energy_chunk_38,Renewable energy,en,13.598814868449024,1,JUDGED
+E05,English,B_Urdu_Only,What are renewable energy sources?,1,en_wiki_renewable_energy_chunk_1,Renewable energy,en,14.616857101689893,2,JUDGED
+E05,English,B_Urdu_Only,What are renewable energy sources?,2,en_wiki_renewable_energy_chunk_6,Renewable energy,en,14.53744206125753,1,JUDGED
+E05,English,B_Urdu_Only,What are renewable energy sources?,3,en_wiki_renewable_energy_chunk_4,Renewable energy,en,14.17148644953518,2,JUDGED
+E05,English,B_Urdu_Only,What are renewable energy sources?,4,en_wiki_renewable_energy_chunk_58,Renewable energy,en,13.618925588688464,0,JUDGED
+E05,English,B_Urdu_Only,What are renewable energy sources?,5,en_wiki_renewable_energy_chunk_38,Renewable energy,en,13.598814868449024,1,JUDGED
+E05,English,C_Original_Urdu_RRF,What are renewable energy sources?,1,en_wiki_renewable_energy_chunk_1,Renewable energy,en,14.616857101689893,2,JUDGED
+E05,English,C_Original_Urdu_RRF,What are renewable energy sources?,2,en_wiki_renewable_energy_chunk_6,Renewable energy,en,14.53744206125753,1,JUDGED
+E05,English,C_Original_Urdu_RRF,What are renewable energy sources?,3,en_wiki_renewable_energy_chunk_4,Renewable energy,en,14.17148644953518,2,JUDGED
+E05,English,C_Original_Urdu_RRF,What are renewable energy sources?,4,en_wiki_renewable_energy_chunk_58,Renewable energy,en,13.618925588688464,0,JUDGED
+E05,English,C_Original_Urdu_RRF,What are renewable energy sources?,5,en_wiki_renewable_energy_chunk_38,Renewable energy,en,13.598814868449024,1,JUDGED
+E05,English,D_Weighted_RRF,What are renewable energy sources?,1,en_wiki_renewable_energy_chunk_1,Renewable energy,en,14.616857101689893,2,JUDGED
+E05,English,D_Weighted_RRF,What are renewable energy sources?,2,en_wiki_renewable_energy_chunk_6,Renewable energy,en,14.53744206125753,1,JUDGED
+E05,English,D_Weighted_RRF,What are renewable energy sources?,3,en_wiki_renewable_energy_chunk_4,Renewable energy,en,14.17148644953518,2,JUDGED
+E05,English,D_Weighted_RRF,What are renewable energy sources?,4,en_wiki_renewable_energy_chunk_58,Renewable energy,en,13.618925588688464,0,JUDGED
+E05,English,D_Weighted_RRF,What are renewable energy sources?,5,en_wiki_renewable_energy_chunk_38,Renewable energy,en,13.598814868449024,1,JUDGED
+C01,Cross-lingual,A_Current_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,1,ur_wiki_computer_chunk_15,کمپیوٹر,ur,26.811153567270665,2,JUDGED
+C01,Cross-lingual,A_Current_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,2,ur_wiki_computer_chunk_1,کمپیوٹر,ur,25.37806210411217,2,JUDGED
+C01,Cross-lingual,A_Current_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,3,ur_wiki_computer_chunk_5,کمپیوٹر,ur,25.019420926640706,2,JUDGED
+C01,Cross-lingual,A_Current_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,4,ur_wiki_computer_chunk_9,کمپیوٹر,ur,20.533825924053726,1,JUDGED
+C01,Cross-lingual,A_Current_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,5,ur_wiki_artificial_intelligence_chunk_1,مصنوعی ذہانت,ur,20.29328564257756,0,JUDGED
+C01,Cross-lingual,B_Urdu_Only,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,1,ur_wiki_computer_chunk_15,کمپیوٹر,ur,26.811153567270665,2,JUDGED
+C01,Cross-lingual,B_Urdu_Only,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,2,ur_wiki_computer_chunk_1,کمپیوٹر,ur,25.37806210411217,2,JUDGED
+C01,Cross-lingual,B_Urdu_Only,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,3,ur_wiki_computer_chunk_5,کمپیوٹر,ur,25.019420926640706,2,JUDGED
+C01,Cross-lingual,B_Urdu_Only,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,4,ur_wiki_computer_chunk_9,کمپیوٹر,ur,20.533825924053726,1,JUDGED
+C01,Cross-lingual,B_Urdu_Only,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,5,ur_wiki_artificial_intelligence_chunk_1,مصنوعی ذہانت,ur,20.29328564257756,0,JUDGED
+C01,Cross-lingual,C_Original_Urdu_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,1,ur_wiki_computer_chunk_15,کمپیوٹر,ur,26.811153567270665,2,JUDGED
+C01,Cross-lingual,C_Original_Urdu_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,2,ur_wiki_computer_chunk_1,کمپیوٹر,ur,25.37806210411217,2,JUDGED
+C01,Cross-lingual,C_Original_Urdu_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,3,ur_wiki_computer_chunk_5,کمپیوٹر,ur,25.019420926640706,2,JUDGED
+C01,Cross-lingual,C_Original_Urdu_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,4,ur_wiki_computer_chunk_9,کمپیوٹر,ur,20.533825924053726,1,JUDGED
+C01,Cross-lingual,C_Original_Urdu_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,5,ur_wiki_artificial_intelligence_chunk_1,مصنوعی ذہانت,ur,20.29328564257756,0,JUDGED
+C01,Cross-lingual,D_Weighted_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,1,ur_wiki_computer_chunk_15,کمپیوٹر,ur,26.811153567270665,2,JUDGED
+C01,Cross-lingual,D_Weighted_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,2,ur_wiki_computer_chunk_1,کمپیوٹر,ur,25.37806210411217,2,JUDGED
+C01,Cross-lingual,D_Weighted_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,3,ur_wiki_computer_chunk_5,کمپیوٹر,ur,25.019420926640706,2,JUDGED
+C01,Cross-lingual,D_Weighted_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,4,ur_wiki_computer_chunk_9,کمپیوٹر,ur,20.533825924053726,1,JUDGED
+C01,Cross-lingual,D_Weighted_RRF,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,5,ur_wiki_artificial_intelligence_chunk_1,مصنوعی ذہانت,ur,20.29328564257756,0,JUDGED
+C02,Cross-lingual,A_Current_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,1,ur_wiki_renewable_energy_chunk_1,قابل تجدید توانائی,ur,36.50041812321615,2,JUDGED
+C02,Cross-lingual,A_Current_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,2,ur_wiki_renewable_energy_chunk_4,قابل تجدید توانائی,ur,36.487037676345835,1,JUDGED
+C02,Cross-lingual,A_Current_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,3,ur_wiki_renewable_energy_chunk_3,قابل تجدید توانائی,ur,33.050479875639915,1,JUDGED
+C02,Cross-lingual,A_Current_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,4,ur_wiki_renewable_energy_chunk_5,قابل تجدید توانائی,ur,32.68365642215691,1,JUDGED
+C02,Cross-lingual,A_Current_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,5,ur_wiki_renewable_energy_chunk_2,قابل تجدید توانائی,ur,27.80516017996551,1,JUDGED
+C02,Cross-lingual,B_Urdu_Only,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,1,ur_wiki_renewable_energy_chunk_1,قابل تجدید توانائی,ur,36.50041812321615,2,JUDGED
+C02,Cross-lingual,B_Urdu_Only,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,2,ur_wiki_renewable_energy_chunk_4,قابل تجدید توانائی,ur,36.487037676345835,1,JUDGED
+C02,Cross-lingual,B_Urdu_Only,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,3,ur_wiki_renewable_energy_chunk_3,قابل تجدید توانائی,ur,33.050479875639915,1,JUDGED
+C02,Cross-lingual,B_Urdu_Only,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,4,ur_wiki_renewable_energy_chunk_5,قابل تجدید توانائی,ur,32.68365642215691,1,JUDGED
+C02,Cross-lingual,B_Urdu_Only,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,5,ur_wiki_renewable_energy_chunk_2,قابل تجدید توانائی,ur,27.80516017996551,1,JUDGED
+C02,Cross-lingual,C_Original_Urdu_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,1,ur_wiki_renewable_energy_chunk_1,قابل تجدید توانائی,ur,36.50041812321615,2,JUDGED
+C02,Cross-lingual,C_Original_Urdu_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,2,ur_wiki_renewable_energy_chunk_4,قابل تجدید توانائی,ur,36.487037676345835,1,JUDGED
+C02,Cross-lingual,C_Original_Urdu_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,3,ur_wiki_renewable_energy_chunk_3,قابل تجدید توانائی,ur,33.050479875639915,1,JUDGED
+C02,Cross-lingual,C_Original_Urdu_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,4,ur_wiki_renewable_energy_chunk_5,قابل تجدید توانائی,ur,32.68365642215691,1,JUDGED
+C02,Cross-lingual,C_Original_Urdu_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,5,ur_wiki_renewable_energy_chunk_2,قابل تجدید توانائی,ur,27.80516017996551,1,JUDGED
+C02,Cross-lingual,D_Weighted_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,1,ur_wiki_renewable_energy_chunk_1,قابل تجدید توانائی,ur,36.50041812321615,2,JUDGED
+C02,Cross-lingual,D_Weighted_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,2,ur_wiki_renewable_energy_chunk_4,قابل تجدید توانائی,ur,36.487037676345835,1,JUDGED
+C02,Cross-lingual,D_Weighted_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,3,ur_wiki_renewable_energy_chunk_3,قابل تجدید توانائی,ur,33.050479875639915,1,JUDGED
+C02,Cross-lingual,D_Weighted_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,4,ur_wiki_renewable_energy_chunk_5,قابل تجدید توانائی,ur,32.68365642215691,1,JUDGED
+C02,Cross-lingual,D_Weighted_RRF,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,5,ur_wiki_renewable_energy_chunk_2,قابل تجدید توانائی,ur,27.80516017996551,1,JUDGED
+C03,Cross-lingual,A_Current_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,1,ur_wiki_biology_chunk_41,حیاتیات,ur,23.449690539468186,1,JUDGED
+C03,Cross-lingual,A_Current_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,2,ur_wiki_biology_chunk_40,حیاتیات,ur,18.892189601592893,1,JUDGED
+C03,Cross-lingual,A_Current_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,3,ur_wiki_biology_chunk_10,حیاتیات,ur,18.673235298995536,2,JUDGED
+C03,Cross-lingual,A_Current_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,4,ur_wiki_biology_chunk_9,حیاتیات,ur,18.21587195992766,2,JUDGED
+C03,Cross-lingual,A_Current_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,5,ur_wiki_biology_chunk_6,حیاتیات,ur,17.8408432035785,1,JUDGED
+C03,Cross-lingual,B_Urdu_Only,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,1,ur_wiki_biology_chunk_41,حیاتیات,ur,23.449690539468186,1,JUDGED
+C03,Cross-lingual,B_Urdu_Only,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,2,ur_wiki_biology_chunk_40,حیاتیات,ur,18.892189601592893,1,JUDGED
+C03,Cross-lingual,B_Urdu_Only,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,3,ur_wiki_biology_chunk_10,حیاتیات,ur,18.673235298995536,2,JUDGED
+C03,Cross-lingual,B_Urdu_Only,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,4,ur_wiki_biology_chunk_9,حیاتیات,ur,18.21587195992766,2,JUDGED
+C03,Cross-lingual,B_Urdu_Only,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,5,ur_wiki_biology_chunk_6,حیاتیات,ur,17.8408432035785,1,JUDGED
+C03,Cross-lingual,C_Original_Urdu_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,1,ur_wiki_biology_chunk_41,حیاتیات,ur,23.449690539468186,1,JUDGED
+C03,Cross-lingual,C_Original_Urdu_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,2,ur_wiki_biology_chunk_40,حیاتیات,ur,18.892189601592893,1,JUDGED
+C03,Cross-lingual,C_Original_Urdu_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,3,ur_wiki_biology_chunk_10,حیاتیات,ur,18.673235298995536,2,JUDGED
+C03,Cross-lingual,C_Original_Urdu_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,4,ur_wiki_biology_chunk_9,حیاتیات,ur,18.21587195992766,2,JUDGED
+C03,Cross-lingual,C_Original_Urdu_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,5,ur_wiki_biology_chunk_6,حیاتیات,ur,17.8408432035785,1,JUDGED
+C03,Cross-lingual,D_Weighted_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,1,ur_wiki_biology_chunk_41,حیاتیات,ur,23.449690539468186,1,JUDGED
+C03,Cross-lingual,D_Weighted_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,2,ur_wiki_biology_chunk_40,حیاتیات,ur,18.892189601592893,1,JUDGED
+C03,Cross-lingual,D_Weighted_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,3,ur_wiki_biology_chunk_10,حیاتیات,ur,18.673235298995536,2,JUDGED
+C03,Cross-lingual,D_Weighted_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,4,ur_wiki_biology_chunk_9,حیاتیات,ur,18.21587195992766,2,JUDGED
+C03,Cross-lingual,D_Weighted_RRF,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,5,ur_wiki_biology_chunk_6,حیاتیات,ur,17.8408432035785,1,JUDGED
+C04,Cross-lingual,A_Current_RRF,What is the importance of studying history?,1,en_wiki_history_chunk_3,History,en,20.636774393269484,2,JUDGED
+C04,Cross-lingual,A_Current_RRF,What is the importance of studying history?,2,en_wiki_history_chunk_27,History,en,17.33767731935066,1,JUDGED
+C04,Cross-lingual,A_Current_RRF,What is the importance of studying history?,3,en_wiki_education_chunk_1,Education,en,16.380800961688742,0,JUDGED
+C04,Cross-lingual,A_Current_RRF,What is the importance of studying history?,4,en_wiki_education_chunk_43,Education,en,16.18862826593811,0,JUDGED
+C04,Cross-lingual,A_Current_RRF,What is the importance of studying history?,5,en_wiki_history_chunk_38,History,en,15.677205214770389,1,JUDGED
+C04,Cross-lingual,B_Urdu_Only,What is the importance of studying history?,1,en_wiki_history_chunk_3,History,en,20.636774393269484,2,JUDGED
+C04,Cross-lingual,B_Urdu_Only,What is the importance of studying history?,2,en_wiki_history_chunk_27,History,en,17.33767731935066,1,JUDGED
+C04,Cross-lingual,B_Urdu_Only,What is the importance of studying history?,3,en_wiki_education_chunk_1,Education,en,16.380800961688742,0,JUDGED
+C04,Cross-lingual,B_Urdu_Only,What is the importance of studying history?,4,en_wiki_education_chunk_43,Education,en,16.18862826593811,0,JUDGED
+C04,Cross-lingual,B_Urdu_Only,What is the importance of studying history?,5,en_wiki_history_chunk_38,History,en,15.677205214770389,1,JUDGED
+C04,Cross-lingual,C_Original_Urdu_RRF,What is the importance of studying history?,1,en_wiki_history_chunk_3,History,en,20.636774393269484,2,JUDGED
+C04,Cross-lingual,C_Original_Urdu_RRF,What is the importance of studying history?,2,en_wiki_history_chunk_27,History,en,17.33767731935066,1,JUDGED
+C04,Cross-lingual,C_Original_Urdu_RRF,What is the importance of studying history?,3,en_wiki_education_chunk_1,Education,en,16.380800961688742,0,JUDGED
+C04,Cross-lingual,C_Original_Urdu_RRF,What is the importance of studying history?,4,en_wiki_education_chunk_43,Education,en,16.18862826593811,0,JUDGED
+C04,Cross-lingual,C_Original_Urdu_RRF,What is the importance of studying history?,5,en_wiki_history_chunk_38,History,en,15.677205214770389,1,JUDGED
+C04,Cross-lingual,D_Weighted_RRF,What is the importance of studying history?,1,en_wiki_history_chunk_3,History,en,20.636774393269484,2,JUDGED
+C04,Cross-lingual,D_Weighted_RRF,What is the importance of studying history?,2,en_wiki_history_chunk_27,History,en,17.33767731935066,1,JUDGED
+C04,Cross-lingual,D_Weighted_RRF,What is the importance of studying history?,3,en_wiki_education_chunk_1,Education,en,16.380800961688742,0,JUDGED
+C04,Cross-lingual,D_Weighted_RRF,What is the importance of studying history?,4,en_wiki_education_chunk_43,Education,en,16.18862826593811,0,JUDGED
+C04,Cross-lingual,D_Weighted_RRF,What is the importance of studying history?,5,en_wiki_history_chunk_38,History,en,15.677205214770389,1,JUDGED
+C05,Cross-lingual,A_Current_RRF,What is energy and how is it measured?,1,en_wiki_education_chunk_42,Education,en,17.136478217386824,0,JUDGED
+C05,Cross-lingual,A_Current_RRF,What is energy and how is it measured?,2,en_wiki_energy_chunk_35,Energy,en,17.031176077038474,2,JUDGED
+C05,Cross-lingual,A_Current_RRF,What is energy and how is it measured?,3,en_wiki_energy_chunk_37,Energy,en,16.871522728405434,2,JUDGED
+C05,Cross-lingual,A_Current_RRF,What is energy and how is it measured?,4,en_wiki_energy_chunk_36,Energy,en,16.524173167208584,1,JUDGED
+C05,Cross-lingual,A_Current_RRF,What is energy and how is it measured?,5,en_wiki_education_chunk_41,Education,en,16.2575122312089,0,JUDGED
+C05,Cross-lingual,B_Urdu_Only,What is energy and how is it measured?,1,en_wiki_education_chunk_42,Education,en,17.136478217386824,0,JUDGED
+C05,Cross-lingual,B_Urdu_Only,What is energy and how is it measured?,2,en_wiki_energy_chunk_35,Energy,en,17.031176077038474,2,JUDGED
+C05,Cross-lingual,B_Urdu_Only,What is energy and how is it measured?,3,en_wiki_energy_chunk_37,Energy,en,16.871522728405434,2,JUDGED
+C05,Cross-lingual,B_Urdu_Only,What is energy and how is it measured?,4,en_wiki_energy_chunk_36,Energy,en,16.524173167208584,1,JUDGED
+C05,Cross-lingual,B_Urdu_Only,What is energy and how is it measured?,5,en_wiki_education_chunk_41,Education,en,16.2575122312089,0,JUDGED
+C05,Cross-lingual,C_Original_Urdu_RRF,What is energy and how is it measured?,1,en_wiki_education_chunk_42,Education,en,17.136478217386824,0,JUDGED
+C05,Cross-lingual,C_Original_Urdu_RRF,What is energy and how is it measured?,2,en_wiki_energy_chunk_35,Energy,en,17.031176077038474,2,JUDGED
+C05,Cross-lingual,C_Original_Urdu_RRF,What is energy and how is it measured?,3,en_wiki_energy_chunk_37,Energy,en,16.871522728405434,2,JUDGED
+C05,Cross-lingual,C_Original_Urdu_RRF,What is energy and how is it measured?,4,en_wiki_energy_chunk_36,Energy,en,16.524173167208584,1,JUDGED
+C05,Cross-lingual,C_Original_Urdu_RRF,What is energy and how is it measured?,5,en_wiki_education_chunk_41,Education,en,16.2575122312089,0,JUDGED
+C05,Cross-lingual,D_Weighted_RRF,What is energy and how is it measured?,1,en_wiki_education_chunk_42,Education,en,17.136478217386824,0,JUDGED
+C05,Cross-lingual,D_Weighted_RRF,What is energy and how is it measured?,2,en_wiki_energy_chunk_35,Energy,en,17.031176077038474,2,JUDGED
+C05,Cross-lingual,D_Weighted_RRF,What is energy and how is it measured?,3,en_wiki_energy_chunk_37,Energy,en,16.871522728405434,2,JUDGED
+C05,Cross-lingual,D_Weighted_RRF,What is energy and how is it measured?,4,en_wiki_energy_chunk_36,Energy,en,16.524173167208584,1,JUDGED
+C05,Cross-lingual,D_Weighted_RRF,What is energy and how is it measured?,5,en_wiki_education_chunk_41,Education,en,16.2575122312089,0,JUDGED

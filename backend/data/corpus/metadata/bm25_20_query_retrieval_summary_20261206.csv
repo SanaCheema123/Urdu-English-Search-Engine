@@ -1,0 +1,41 @@
+﻿query_id,category,method,retrieved_count,query_variants,no_results
+R01,Roman Urdu,Original BM25,5,computer kaise kaam karta hai || computer how work does || کمپیوٹر کیسے کام کرتا ہے,no
+R01,Roman Urdu,Expanded BM25,5,computer kaise kaam karta hai || computer how work does || کمپیوٹر کیسے کام کرتا ہے,no
+R02,Roman Urdu,Original BM25,5,internet kya hai aur kaise kaam karta hai || internet what and how work does || internet کیا ہے اور کیسے کام کرتا ہے,no
+R02,Roman Urdu,Expanded BM25,5,internet kya hai aur kaise kaam karta hai || internet what and how work does || internet کیا ہے اور کیسے کام کرتا ہے,no
+R03,Roman Urdu,Original BM25,0,zaraat kya hai aur iski ahmiyat kya hai || agriculture what and iski importance what || زراعت کیا ہے اور iski اہمیت کیا ہے,yes
+R03,Roman Urdu,Expanded BM25,5,zaraat kya hai aur iski ahmiyat kya hai || agriculture what and iski importance what || زراعت کیا ہے اور iski اہمیت کیا ہے,no
+R04,Roman Urdu,Original BM25,0,hayatiyat mein kya parhaya jata hai || hayatiyat in what parhaya jata || hayatiyat میں کیا parhaya jata ہے,yes
+R04,Roman Urdu,Expanded BM25,5,hayatiyat mein kya parhaya jata hai || hayatiyat in what parhaya jata || hayatiyat میں کیا parhaya jata ہے,no
+R05,Roman Urdu,Original BM25,0,tajdeed pazeer tawanai kya hoti hai || tajdeed pazeer energy what || tajdeed pazeer توانائی کیا ہوتی ہے,yes
+R05,Roman Urdu,Expanded BM25,5,tajdeed pazeer tawanai kya hoti hai || tajdeed pazeer energy what || tajdeed pazeer توانائی کیا ہوتی ہے,no
+U01,Urdu,Original BM25,5,سائنس میں سائنسی طریقہ کار کیا ہے؟,no
+U01,Urdu,Expanded BM25,5,سائنس میں سائنسی طریقہ کار کیا ہے؟,no
+U02,Urdu,Original BM25,5,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,no
+U02,Urdu,Expanded BM25,5,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,no
+U03,Urdu,Original BM25,5,تعلیم سے کیا مراد ہے؟,no
+U03,Urdu,Expanded BM25,5,تعلیم سے کیا مراد ہے؟,no
+U04,Urdu,Original BM25,5,تاریخ کا مطالعہ کیوں اہم ہے؟,no
+U04,Urdu,Expanded BM25,5,تاریخ کا مطالعہ کیوں اہم ہے؟,no
+U05,Urdu,Original BM25,5,مصنوعی ذہانت کیا ہے؟,no
+U05,Urdu,Expanded BM25,5,مصنوعی ذہانت کیا ہے؟,no
+E01,English,Original BM25,5,What is biology and what does it study?,no
+E01,English,Expanded BM25,5,What is biology and what does it study?,no
+E02,English,Original BM25,5,How does the internet connect computers?,no
+E02,English,Expanded BM25,5,How does the internet connect computers?,no
+E03,English,Original BM25,5,What is agriculture and how did it support civilization?,no
+E03,English,Expanded BM25,5,What is agriculture and how did it support civilization?,no
+E04,English,Original BM25,5,What is the scientific method?,no
+E04,English,Expanded BM25,5,What is the scientific method?,no
+E05,English,Original BM25,5,What are renewable energy sources?,no
+E05,English,Expanded BM25,5,What are renewable energy sources?,no
+C01,Cross-lingual,Original BM25,5,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,no
+C01,Cross-lingual,Expanded BM25,5,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,no
+C02,Cross-lingual,Original BM25,5,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,no
+C02,Cross-lingual,Expanded BM25,5,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,no
+C03,Cross-lingual,Original BM25,5,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,no
+C03,Cross-lingual,Expanded BM25,5,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,no
+C04,Cross-lingual,Original BM25,5,What is the importance of studying history?,no
+C04,Cross-lingual,Expanded BM25,5,What is the importance of studying history?,no
+C05,Cross-lingual,Original BM25,5,What is energy and how is it measured?,no
+C05,Cross-lingual,Expanded BM25,5,What is energy and how is it measured?,no

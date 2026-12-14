@@ -1,0 +1,21 @@
+﻿query_id,category,query,query_language,expected_target_language,review_status
+R01,Roman Urdu,computer kaise kaam karta hai,Roman Urdu,ur,NOT_EVALUATED
+R02,Roman Urdu,internet kya hai aur kaise kaam karta hai,Roman Urdu,ur,NOT_EVALUATED
+R03,Roman Urdu,zaraat kya hai aur iski ahmiyat kya hai,Roman Urdu,ur,NOT_EVALUATED
+R04,Roman Urdu,hayatiyat mein kya parhaya jata hai,Roman Urdu,ur,NOT_EVALUATED
+R05,Roman Urdu,tajdeed pazeer tawanai kya hoti hai,Roman Urdu,ur,NOT_EVALUATED
+U01,Urdu,سائنس میں سائنسی طریقہ کار کیا ہے؟,ur,ur,NOT_EVALUATED
+U02,Urdu,توانائی کسے کہتے ہیں اور اس کی اقسام کیا ہیں؟,ur,ur,NOT_EVALUATED
+U03,Urdu,تعلیم سے کیا مراد ہے؟,ur,ur,NOT_EVALUATED
+U04,Urdu,تاریخ کا مطالعہ کیوں اہم ہے؟,ur,ur,NOT_EVALUATED
+U05,Urdu,مصنوعی ذہانت کیا ہے؟,ur,ur,NOT_EVALUATED
+E01,English,What is biology and what does it study?,en,en,NOT_EVALUATED
+E02,English,How does the internet connect computers?,en,en,NOT_EVALUATED
+E03,English,What is agriculture and how did it support civilization?,en,en,NOT_EVALUATED
+E04,English,What is the scientific method?,en,en,NOT_EVALUATED
+E05,English,What are renewable energy sources?,en,en,NOT_EVALUATED
+C01,Cross-lingual,کمپیوٹر کیا ہے اور پروگرام کیسے کام کرتے ہیں؟,ur,en,NOT_EVALUATED
+C02,Cross-lingual,قابل تجدید توانائی کے ذرائع کون سے ہیں؟,ur,en,NOT_EVALUATED
+C03,Cross-lingual,حیاتیات زندگی کا مطالعہ کیسے کرتی ہے؟,ur,en,NOT_EVALUATED
+C04,Cross-lingual,What is the importance of studying history?,en,ur,NOT_EVALUATED
+C05,Cross-lingual,What is energy and how is it measured?,en,ur,NOT_EVALUATED

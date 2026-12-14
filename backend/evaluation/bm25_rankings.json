@@ -1,0 +1,113 @@
+{
+    "healthcare patient medical services": [
+        {
+            "chunk_id": "english_healthcare.txt_chunk_1",
+            "document_name": "healthcare.txt",
+            "language": "english"
+        },
+        {
+            "chunk_id": "english_ai.txt_chunk_1",
+            "document_name": "english_ai.txt",
+            "language": "english"
+        },
+        {
+            "chunk_id": "english_artificial_intelligence.txt_chunk_1",
+            "document_name": "artificial_intelligence.txt",
+            "language": "english"
+        }
+    ],
+    "صحت مریض طبی سہولیات": [
+        {
+            "chunk_id": "urdu_healthcare.txt_chunk_1",
+            "document_name": "healthcare.txt",
+            "language": "urdu"
+        },
+        {
+            "chunk_id": "urdu_climate_change.txt_chunk_1",
+            "document_name": "climate_change.txt",
+            "language": "urdu"
+        }
+    ],
+    "online learning students education": [
+        {
+            "chunk_id": "english_education.txt_chunk_1",
+            "document_name": "education.txt",
+            "language": "english"
+        },
+        {
+            "chunk_id": "english_ai.txt_chunk_1",
+            "document_name": "english_ai.txt",
+            "language": "english"
+        },
+        {
+            "chunk_id": "english_artificial_intelligence.txt_chunk_1",
+            "document_name": "artificial_intelligence.txt",
+            "language": "english"
+        }
+    ],
+    "آن لائن تعلیم طلبہ سیکھنے": [
+        {
+            "chunk_id": "urdu_education.txt_chunk_1",
+            "document_name": "education.txt",
+            "language": "urdu"
+        }
+    ],
+    "modern agriculture crop production": [
+        {
+            "chunk_id": "english_agriculture.txt_chunk_1",
+            "document_name": "agriculture.txt",
+            "language": "english"
+        },
+        {
+            "chunk_id": "english_healthcare.txt_chunk_1",
+            "document_name": "healthcare.txt",
+            "language": "english"
+        },
+        {
+            "chunk_id": "english_climate_change.txt_chunk_1",
+            "document_name": "climate_change.txt",
+            "language": "english"
+        }
+    ],
+    "جدید زراعت فصلوں کی پیداوار": [
+        {
+            "chunk_id": "urdu_agriculture.txt_chunk_1",
+            "document_name": "agriculture.txt",
+            "language": "urdu"
+        },
+        {
+            "chunk_id": "urdu_healthcare.txt_chunk_1",
+            "document_name": "healthcare.txt",
+            "language": "urdu"
+        },
+        {
+            "chunk_id": "urdu_ai.txt_chunk_1",
+            "document_name": "urdu_ai.txt",
+            "language": "urdu"
+        },
+        {
+            "chunk_id": "urdu_education.txt_chunk_1",
+            "document_name": "education.txt",
+            "language": "urdu"
+        },
+        {
+            "chunk_id": "urdu_artificial_intelligence.txt_chunk_1",
+            "document_name": "artificial_intelligence.txt",
+            "language": "urdu"
+        }
+    ],
+    "climate change global warming": [
+        {
+            "chunk_id": "english_climate_change.txt_chunk_1",
+            "document_name": "climate_change.txt",
+            "language": "english"
+        }
+    ],
+    "موسمیاتی تبدیلی عالمی حدت": [
+        {
+            "chunk_id": "urdu_climate_change.txt_chunk_1",
+            "document_name": "climate_change.txt",
+            "language": "urdu"
+        }
+    ]
+}

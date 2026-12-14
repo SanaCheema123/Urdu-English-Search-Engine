@@ -1,0 +1,9 @@
+﻿query,method,precision_at_5,recall_at_5,mrr,ndcg_at_10,judged_relevant_candidates,retrieved_relevant_count,unjudged_retrieved_results,unjudged_handling
+masnooi zehanat kya hai,Original BM25,0.000000,0.000000,0.000000,0.000000,5,0,0,None
+ilm hasil karna kyun zaroori hai,Original BM25,0.000000,0.000000,0.000000,0.000000,2,0,0,None
+computer kaise kaam karta hai,Original BM25,0.800000,0.444444,1.000000,0.384660,9,4,0,None
+kheti aur zaraat mein kya farq hai,Original BM25,0.000000,0.000000,0.000000,0.000000,3,0,0,None
+masnooi zehanat kya hai,Expanded BM25,1.000000,1.000000,1.000000,0.797917,5,5,0,None
+ilm hasil karna kyun zaroori hai,Expanded BM25,0.400000,1.000000,1.000000,0.919721,2,2,0,None
+computer kaise kaam karta hai,Expanded BM25,1.000000,0.555556,1.000000,0.734918,9,5,0,None
+kheti aur zaraat mein kya farq hai,Expanded BM25,0.600000,1.000000,1.000000,0.885460,3,3,0,None
